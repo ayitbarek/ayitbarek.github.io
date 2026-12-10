@@ -60,9 +60,9 @@ permalink: /teaching/
         <p>Students explore the intestinal lining, the microbes that live alongside it and the immune cells that protect it. The course connects these interactions to nutrition and enteric disease.</p>
       </article>
       <article>
-        <p class="tc-code">ANFS 111</p>
-        <h3>Animal and Food Science Exploration</h3>
-        <p>My contribution focuses on the development of the chicken embryo, from the first stages of incubation to hatch.</p>
+        <p class="tc-code">ANFS 112</p>
+        <h3>Animal Handling</h3>
+        <p>I teach the <strong>Poultry Handling</strong> section of this course.</p>
       </article>
       <article>
         <p class="tc-code">ANFS 865 · 2024</p>
