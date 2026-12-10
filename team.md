@@ -27,22 +27,23 @@ permalink: /team/
 .yl-team .yt-links{display:flex;gap:10px 24px;flex-wrap:wrap;font-weight:600;font-size:16px}
 .yl-team .yt-block{border-top:1px solid #bcd4e6;padding:32px 0 42px}
 .yl-team .yt-block h2{font-size:clamp(29px,2.7vw,38px);margin-bottom:24px}
-.yl-team .yt-pair{display:grid;grid-template-columns:1fr 1fr;gap:clamp(18px,3vw,40px)}
-.yl-team .yt-pair article{background:#f1f7fc;border-top:3px solid #78acd4;padding:clamp(20px,2vw,32px)}
+.yl-team .yt-students{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:clamp(16px,2vw,28px)}
+.yl-team .yt-students article{background:#f1f7fc;border-top:3px solid #78acd4;padding:clamp(20px,2vw,32px)}
 .yl-team h3{font-size:clamp(25px,2vw,31px);margin:0 0 6px}
-.yl-team .yt-pair .yt-role{margin-bottom:13px}
+.yl-team .yt-students .yt-role{margin-bottom:13px}
 .yl-team .yt-row{display:grid;grid-template-columns:1.2fr 1.4fr 1.25fr .7fr;gap:16px;align-items:baseline;border-bottom:1px solid #d7e6f0;padding:16px 0;font-size:16px}
 .yl-team .yt-row strong{color:#103b60;font:normal 21px/1.3 Georgia,serif}
 .yl-team .yt-row span:last-child{text-align:right;color:#375b75;font-variant-numeric:tabular-nums;white-space:nowrap}
 .yl-team .yt-foot{background:#eaf4fc;padding:22px 7%;border-left:4px solid #ffd200}
-@media(max-width:910px){
+@media(max-width:960px){
+.yl-team .yt-students{grid-template-columns:1fr;gap:18px}
 .yl-team .yt-inner{margin:0 4%}
 .yl-team .yt-row{grid-template-columns:1fr auto;gap:4px 10px}
 .yl-team .yt-row span:last-child{grid-row:1;grid-column:2}
 .yl-team .yt-row span:nth-child(2),.yl-team .yt-row span:nth-child(3){grid-column:1/-1}
 }
 @media(max-width:700px){
-.yl-team .yt-pi,.yl-team .yt-pair{grid-template-columns:1fr;gap:22px}
+.yl-team .yt-pi,.yl-team .yt-students{grid-template-columns:1fr;gap:22px}
 .yl-team .yt-photo{width: min(64%,220px)}
 .yl-team .yt-links{gap:12px 18px}
 .yl-team .yt-row{font-size:15px}
@@ -74,7 +75,7 @@ permalink: /team/
     </section>
     <section class="yt-block" aria-labelledby="yt-current">
       <h2 id="yt-current">Current students</h2>
-      <div class="yt-pair">
+      <div class="yt-students">
         <article>
           <h3>Sadique Abdallah</h3>
           <p class="yt-role">PhD student · 2025–present</p>
@@ -84,6 +85,11 @@ permalink: /team/
           <h3>Da’Ja Moultrie</h3>
           <p class="yt-role">MSc student · 2026–present</p>
           <p>Da’Ja investigates whether delivering feed additives <i>in ovo</i> can improve disease resistance in broiler chickens after hatch.</p>
+        </article>
+        <article>
+          <h3>Jackson Carlisle</h3>
+          <p class="yt-role">Undergraduate student · 2026–present</p>
+          <p>Jackson is interested in the role of the gut microbiome in necrotic enteritis in chickens.</p>
         </article>
       </div>
     </section>
