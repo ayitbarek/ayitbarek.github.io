@@ -32,7 +32,7 @@ permalink: /facilities/
 <div class="yf-lead">
 <p class="yf-by">Yitbarek Lab<br>University of Delaware</p>
 <h1>Research Facilities</h1>
-<p class="yf-intro">Our lab studies poultry health at three University of Delaware facilities. In Newark, we investigate how chickens respond to infection and vaccination. In Georgetown, we conduct broiler trials in research pens and commercial poultry houses.</p>
+<p class="yf-intro">Our lab conducts broiler trials in research pens at both Newark and Georgetown. We also use colony houses in Newark and commercial poultry houses in Georgetown. To study how chickens respond to infection and vaccination, we use BSL-2 and BSL-3 isolators in Newark. The <strong>Charles C. Allen Jr. Biotechnology Laboratory</strong> houses the BSL-3 isolators.</p>
 </div>
 <div class="yf-body">
 <div class="yf-site">
@@ -40,7 +40,7 @@ permalink: /facilities/
 <div>
 <p class="yf-place">Newark, Delaware</p>
 <h2>Poultry Research and Teaching Unit</h2>
-<p>We use Newark’s BSL-2 poultry facilities and laboratories to study how gut microbes and nutrition influence immune responses in chickens. The unit also supports hands-on teaching in poultry care and production.</p>
+<p>In Newark, we conduct broiler trials in research pens and colony houses. The unit’s BSL-2 isolators and laboratories support our studies of how gut microbes and nutrition influence immune responses in chickens. The unit also supports hands-on teaching in poultry care and production.</p>
 <p class="yf-note">UD’s Blue Hen mascots live here, too.</p>
 <p class="yf-more"><a href="https://www.udel.edu/academics/colleges/canr/about/facilities-labs/poultry-facilities/">Explore the poultry facilities</a></p>
 </div>
@@ -50,7 +50,7 @@ permalink: /facilities/
 <div>
 <p class="yf-place">Newark, Delaware</p>
 <h2>Charles C. Allen Jr. Biotechnology Laboratory</h2>
-<p>The USDA-licensed Allen Laboratory is part of the National Animal Health Laboratory Network and supports poultry disease research and diagnostic testing. Its biosafety level 3 (BSL-3) facilities allow scientists to study diseases such as avian influenza and Newcastle disease.</p>
+<p>The USDA-licensed Allen Laboratory is part of the National Animal Health Laboratory Network and supports poultry disease research and diagnostic testing. Its biosafety level 3 (BSL-3) isolators support research on poultry diseases such as avian influenza and Newcastle disease.</p>
 <p class="yf-more"><a href="https://www.udel.edu/academics/colleges/canr/about/facilities-labs/allen-lab/">Learn about the Allen Laboratory</a></p>
 </div>
 </div>
