@@ -1,8 +1,25 @@
-- number: 45
+- number: 47.0
   title: 'Chelated iron supplementation to maternity sows modulates gut microbiota, plasma iron, and influences piglet birth weight and pre-weaning growth'
   authors: 45. Alexander Yitbarek, Tofuko A. Woyengo, Numan Ibne Asad, Jennifer Ronholm, Raj Duggavathi, Bushansingh Baurhoo
   journal: Animal Nutrition - Under Review
   year: 2026
+  - number: 46.0
+  title: 'Microbiome dynamics in broiler chickens in response to dietary supplementation with prebiotic, probiotic, and synbiotic before and after Campylobacter jejuni infection'
+  authors: 47. Shreeya Sharma, Hosni Hassan, Alexander Yitbarek, Raveendra R Kulkarni, Khaled Abdelaziz
+  journal: Poultry Science
+  year: 2026
+  volume: '106'
+  issue: '1'
+  pages: '108188'
+  doi: https://doi.org/10.1016/j.psj.2026.108188
+- number: 45.0
+  title: "Transcriptomic profiling reveals early immune activation and metabolic remodeling in lymphoid tissues following in ovo Marek's disease virus mRNA vaccination in chickens"
+  authors: 46. Janan Shoja Doost, Alexander Yitbarek, Sarah K Wootton, Shahriar Behboudi, Shayan Sharif
+  journal: Veterinary Immunology and Immunopathology
+  year: 2026
+  volume: '292'
+  pages: '111052'
+  doi: https://doi.org/10.1016/j.vetimm.2025.111052
 - number: 44.0
   title: 'Early-life supplementation of poultry-derived lactobacilli drives microbial succession and gut immune modulation in broiler chickens'
   authors: 44. Shreeya Sharma, Anna Seekatz, Mohammadali Alizadeh, Hosni Hassan, Alexander Yitbarek, Scott Pratt, Khaled Abdelaziz
