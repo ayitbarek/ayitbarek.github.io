@@ -1,96 +1,102 @@
 ---
 layout: default
-title: "The Team"
+title: The Team
 permalink: /team/
 ---
 
-<h2 style="margin-bottom:16px;">Principal Investigator</h2>
+<style>
+.yl-team{max-width:1370px;margin:0 auto 44px;color:#203a4e;font:17px/1.6 Arial,sans-serif;text-align:left}
+.yl-team *{box-sizing:border-box}
+.yl-team h1,.yl-team h2,.yl-team h3,.yl-team p{margin:0;padding:0;border:0;text-align:left}
+.yl-team h1,.yl-team h2,.yl-team h3{font:normal 32px/1.16 Georgia,serif;color:#103b60}
+.yl-team p{font:inherit;color:inherit}
+.yl-team a{color:#004b89;text-decoration:underline;text-underline-offset:4px;text-decoration-thickness:1px}
+.yl-team a:hover{color:#052f55;text-decoration-thickness:2px}
+.yl-team a:focus-visible{outline:2px solid #00539f;outline-offset:4px}
+.yl-team .yt-banner{background:linear-gradient(110deg,#d9edff,#c8e5fc 60%,#badefa);padding:clamp(28px,4vw,58px) 7%;border-top:4px solid #00539f}
+.yl-team .yt-by{color:#00539f;font:600 clamp(18px,1.65vw,24px)/1.45 Arial,sans-serif}
+.yl-team h1{font-size:clamp(46px,5.5vw,80px);letter-spacing:-.035em;margin-top:10px}
+.yl-team h1:after{display:block;content:"";width:72px;height:4px;background:#ffd200;margin-top:17px}
+.yl-team .yt-inner{margin:0 7%}
+.yl-team .yt-pi{display:grid;grid-template-columns:minmax(200px,26%) 1fr;gap:6%;align-items:center;margin:clamp(32px,4vw,60px) 0}
+.yl-team .yt-photo{display:block;width:100%;height:auto;max-width:305px;margin:0;padding:0;border:0;box-shadow:none}
+.yl-team .yt-role{color:#00539f;font:bold 15px/1.5 Arial,sans-serif;letter-spacing:.025em}
+.yl-team .yt-pi h2{font-size:clamp(34px,3.4vw,50px);margin:6px 0}
+.yl-team .yt-title{color:#305778;font-size:18px}
+.yl-team .yt-bio{margin:14px 0 18px;max-width:68ch}
+.yl-team .yt-links{display:flex;gap:10px 24px;flex-wrap:wrap;font-weight:600;font-size:16px}
+.yl-team .yt-block{border-top:1px solid #bcd4e6;padding:32px 0 42px}
+.yl-team .yt-block h2{font-size:clamp(29px,2.7vw,38px);margin-bottom:24px}
+.yl-team .yt-pair{display:grid;grid-template-columns:1fr 1fr;gap:clamp(18px,3vw,40px)}
+.yl-team .yt-pair article{background:#f1f7fc;border-top:3px solid #78acd4;padding:clamp(20px,2vw,32px)}
+.yl-team h3{font-size:clamp(25px,2vw,31px);margin:0 0 6px}
+.yl-team .yt-pair .yt-role{margin-bottom:13px}
+.yl-team .yt-row{display:grid;grid-template-columns:1.2fr 1.4fr 1.25fr .7fr;gap:16px;align-items:baseline;border-bottom:1px solid #d7e6f0;padding:16px 0;font-size:16px}
+.yl-team .yt-row strong{color:#103b60;font:normal 21px/1.3 Georgia,serif}
+.yl-team .yt-row span:last-child{text-align:right;color:#375b75;font-variant-numeric:tabular-nums;white-space:nowrap}
+.yl-team .yt-foot{background:#eaf4fc;padding:22px 7%;border-left:4px solid #ffd200}
+@media(max-width:910px){
+.yl-team .yt-inner{margin:0 4%}
+.yl-team .yt-row{grid-template-columns:1fr auto;gap:4px 10px}
+.yl-team .yt-row span:last-child{grid-row:1;grid-column:2}
+.yl-team .yt-row span:nth-child(2),.yl-team .yt-row span:nth-child(3){grid-column:1/-1}
+}
+@media(max-width:700px){
+.yl-team .yt-pi,.yl-team .yt-pair{grid-template-columns:1fr;gap:22px}
+.yl-team .yt-photo{width: min(64%,220px)}
+.yl-team .yt-links{gap:12px 18px}
+.yl-team .yt-row{font-size:15px}
+.yl-team .yt-row strong{font-size:19px}
+.yl-team .yt-block{padding:26px 0 32px}
+}
+</style>
 
-<div style="display:flex;gap:10px;align-items:flex-start;flex-wrap:wrap;margin-bottom:32px;">
-
-  <!-- Image + Buttons -->
-  <div style="position:relative;">
-    <img
-      src="{{ '/Images/Yitbarek.png' | relative_url }}"
-      alt="Dr. Alex Yitbarek"
-      class="team-img"
-      style="width:200px;height:200px;object-fit:cover;border-radius:8px;"
-      loading="lazy"
-    >
-    <!-- Flex container for buttons -->
-    <div style="position:absolute;bottom:-20px;right:-20px;display:flex;gap:10px;">
-      <!-- CV Button -->
-      <a href="{{ '/Images/YitbarekCV.pdf' | relative_url }}" target="_blank" class="cv-button-oval"
-         style="background:white;border-radius:999px;padding:6px 10px;font-size:13px;font-weight:bold;text-decoration:none;box-shadow:0 4px 10px rgba(0,0,0,0.3);display:inline-flex;align-items:center;gap:6px;color:#00539B;border:1px solid #00539B;">
-        <img src="https://img.icons8.com/ios-filled/50/00539B/resume.png" alt="CV" width="16" height="16">
-        <span>CV</span>
-      </a>
-
-      <!-- ORCID Button -->
-      <a href="https://orcid.org/0000-0002-3500-0305" target="_blank" aria-label="ORCID Profile"
-         style="background:#A6CE39;border-radius:999px;padding:6px 10px;box-shadow:0 4px 10px rgba(0,0,0,0.3);display:inline-flex;align-items:center;gap:6px;font-size:13px;font-weight:bold;text-decoration:none;color:white;border:1px solid #A6CE39;">
-        <img src="https://info.orcid.org/wp-content/uploads/2019/11/orcid_16x16.png" alt="ORCID" width="16" height="16">
-        <span>ORCID</span>
-      </a>
-    </div>
+<div class="yl-team">
+  <div class="yt-banner">
+    <p class="yt-by">Yitbarek Lab · University of Delaware</p>
+    <h1>Our team</h1>
   </div>
-
-  <!-- Text Content -->
-  <div style="flex:1;min-width:250px;">
-    <h3 style="margin:0 0 0;">Dr. Alex Yitbarek</h3>
-    <p style="margin:0 0 4px;">Assistant Professor</p>
-    <p style="margin:0;">
-      Research interests include avian immunology, microbiome–immune and host–pathogen interactions, and novel poultry vaccines and delivery systems.
-    </p>
+  <div class="yt-inner">
+    <section class="yt-pi" aria-labelledby="yt-alex">
+      <img class="yt-photo" src="/Images/Yitbarek.png" width="390" height="386" alt="Dr. Alex Yitbarek">
+      <div>
+        <p class="yt-role">Principal investigator</p>
+        <h2 id="yt-alex">Dr. Alex Yitbarek</h2>
+        <p class="yt-title">Assistant Professor, Avian Health Biology</p>
+        <p class="yt-bio">Dr. Yitbarek studies how poultry respond to infection and vaccination. His research examines how pathogens and the microbiome interact with the immune system in the gut and respiratory tract. He also investigates ways to deliver vaccines before and after hatch.</p>
+        <div class="yt-links">
+          <a href="mailto:yitbarek@udel.edu">Email Alex</a>
+          <a href="/Images/YitbarekCV.pdf">CV (PDF)</a>
+          <a href="https://orcid.org/0000-0002-3500-0305">ORCID</a>
+          <a href="https://www.udel.edu/academics/colleges/canr/departments/animal-and-food-sciences/faculty-staff/alexander-yitbarek/">UD faculty profile</a>
+        </div>
+      </div>
+    </section>
+    <section class="yt-block" aria-labelledby="yt-current">
+      <h2 id="yt-current">Current students</h2>
+      <div class="yt-pair">
+        <article>
+          <h3>Sadique Abdallah</h3>
+          <p class="yt-role">PhD student · 2025–present</p>
+          <p>Sadique studies how interactions between poultry and their gut microbes influence intestinal health and productivity.</p>
+        </article>
+        <article>
+          <h3>Da’Ja Moultrie</h3>
+          <p class="yt-role">MSc student · 2026–present</p>
+          <p>Da’Ja investigates whether delivering feed additives <i>in ovo</i> can improve disease resistance in broiler chickens after hatch.</p>
+        </article>
+      </div>
+    </section>
+    <section class="yt-block" aria-labelledby="yt-former">
+      <h2 id="yt-former">Lab alumni</h2>
+      <div role="list">
+        <div class="yt-row" role="listitem"><strong>Aaliyah Smith</strong><span>MSc student</span><span>University of Delaware</span><span>2024–2026</span></div>
+        <div class="yt-row" role="listitem"><strong>Ayobami Aboderin</strong><span>MSc student</span><span>McGill University</span><span>2023–2025</span></div>
+        <div class="yt-row" role="listitem"><strong>Dr. Atul Jadhav</strong><span>MSc student</span><span>McGill University</span><span>2023–2025</span></div>
+        <div class="yt-row" role="listitem"><strong>Violet Geary</strong><span>Summer student · UD Envision</span><span>University of Delaware</span><span>2025</span></div>
+        <div class="yt-row" role="listitem"><strong>Makalah Wolfe</strong><span>Summer student · UD Envision</span><span>University of Delaware</span><span>2024</span></div>
+      </div>
+    </section>
   </div>
+  <p class="yt-foot">Interested in working with us? <a href="/open-positions/">See research opportunities and how to apply →</a></p>
 </div>
-
-<hr>
-
-## Current Students
-
-<div class="team-grid">
-  <div>
-    <h3 style="margin-bottom:0;">Sadique Abdallah</h3>
-    <p style="margin:0 0 4px;">PhD Student (2025 – Present)</p>
-    <p style="margin:0;">Focusing on host–microbiome interactions in poultry with implications for gut health and productivity.</p>
-  </div>
-
-   <div>
-    <h3 style="margin-bottom:0;">Da’Ja Moultrie</h3>
-    <p style="margin:0 0 4px;">MSc Student (2026 – Present)</p>
-    <p style="margin:0;">Working on feed additive supplementation in ovo for enhanced disease resistance post-hatch in broiler chickens.</p>
-  </div>
-</div>
-
-<hr>
-
-
-## Lab Alumni
-
-<div class="team-grid">
-  <div>
-    <h3 style="margin-bottom:0;">Aaliyah Smith</h3>
-    <p style="margin-top:0;">MSc Student (2024 – 2026)<br>University of Delaware</p>
-  </div>
-    
-<div class="team-grid">
-  <div>
-    <h3 style="margin-bottom:0;">Ayobami Aboderin</h3>
-    <p style="margin-top:0;">MSc Student (2023 – 2025)<br>McGill University</p>
-  </div>
-
-  <div>
-    <h3 style="margin-bottom:0;">Dr. Atul Jadhav</h3>
-    <p style="margin-top:0;">MSc Student (2023 – 2025)<br>McGill University</p>
-  </div>
-
-  <div>
-    <h3 style="margin-bottom:0;">Violet Geary</h3>
-    <p style="margin-top:0;">Summer Student – UD Envision (2025)<br>University of Delaware</p>
-  </div>
-
-  <div>
-    <h3 style="margin-bottom:0;">Makalah Wolfe</h3>
-    <p style="margin-top:0;">Summer Student – UD Envision (2024)<br>University of Delaware</p>
-  </div>
