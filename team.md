@@ -123,7 +123,7 @@ permalink: /team/
       <h2 id="yt-former">Lab alumni</h2>
       <div role="list">
         <div class="yt-row" role="listitem"><strong>Aaliyah Smith</strong><span>MSc student</span><span>University of Delaware</span><span>2024–2026</span></div>
-       <div class="yt-row" role="listitem"><strong>Donnell Boney Jr.</strong><span>MSc-Project Advising</span><span>University of Delaware</span><span>2024–2026</span></div>
+       <div class="yt-row" role="listitem"><strong>Donnell Boney Jr.</strong><span>MSc-Project Advising</span><span>University of Delaware</span><span>2025–2026</span></div>
         <div class="yt-row" role="listitem"><strong>Ayobami Aboderin</strong><span>MSc student</span><span>McGill University</span><span>2023–2025</span></div>
         <div class="yt-row" role="listitem"><strong>Dr. Atul Jadhav</strong><span>MSc student</span><span>McGill University</span><span>2023–2025</span></div>
         <div class="yt-row" role="listitem"><strong>Violet Geary</strong><span>Summer student · UD Envision</span><span>University of Delaware</span><span>2025</span></div>
