@@ -1,10 +1,3 @@
-- year: 2017
-  title: Effect of dietary phytase supplementation on greenhouse gas emissions from soil after swine manure application
-  authors: Alexander Yitbarek, Secundino López, Mario Tenuta, Haben Asgedom, James France, Charles Martin Nyachoti, Ermias Kebreab
-  journal: Journal of Cleaner Production
-  volume: 166
-  pages: 1122–1130
-  doi: https://doi.org/10.1016/j.jclepro.2017.08.079
 - number: 46.0
   title: 'Microbiome dynamics in broiler chickens in response to dietary supplementation with prebiotic, probiotic, and synbiotic before and after Campylobacter jejuni infection'
   authors: 46. Shreeya Sharma, Hosni Hassan, Alexander Yitbarek, Raveendra R Kulkarni, Khaled Abdelaziz
@@ -342,6 +335,13 @@
   issue: '3'
   pages: 388-394
   doi: https://doi.org/10.1016/j.vaccine.2017.11.073
+- year: 2017
+  title: Effect of dietary phytase supplementation on greenhouse gas emissions from soil after swine manure application
+  authors: Alexander Yitbarek, Secundino López, Mario Tenuta, Haben Asgedom, James France, Charles Martin Nyachoti, Ermias Kebreab
+  journal: Journal of Cleaner Production
+  volume: 166
+  pages: 1122–1130
+  doi: https://doi.org/10.1016/j.jclepro.2017.08.079
 - number: 15.0
   title: Gene expression profiling of chicken cecal tonsils and ileum following oral
     exposure to soluble and PLGA-encapsulated CpG ODN, and lysate of Campylobacter
