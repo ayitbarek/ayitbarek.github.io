@@ -65,6 +65,19 @@
       nav.classList.toggle("mobile-active");
     }
   </script>
+<!-- Open external links in a new tab -->
+<script>
+document.addEventListener('click', function (event) {
+  const link = event.target.closest('a[href]');
+  if (!link || link.hasAttribute('download')) return;
 
+  if (['http:', 'https:'].includes(link.protocol) &&
+      link.origin !== location.origin) {
+    link.target = '_blank';
+    link.relList.add('noopener');
+  }
+}, true);
+</script>
+    
 </body>
 </html>
