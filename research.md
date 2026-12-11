@@ -167,7 +167,7 @@ permalink: /research/
     toggle.textContent=paused?'Play':'Pause';
     list.setAttribute('aria-live',paused?'polite':'off');
     if(paused||hover||list.contains(document.activeElement)||document.hidden)return;
-    timer=setTimeout(()=>{index=(index+1)%total;render();schedule();},3000);
+    timer=setTimeout(()=>{index=(index+1)%total;render();schedule();},5000);
   }
   function step(delta){
     paused=true;
