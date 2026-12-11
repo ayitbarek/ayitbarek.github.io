@@ -50,6 +50,11 @@ permalink: /team/
 .yl-team .yt-row strong{font-size:19px}
 .yl-team .yt-block{padding:26px 0 32px}
 }
+.yl-team .yt-service{margin:24px 0 0;padding:18px 0 0;border-top:1px solid #c8dbe8}
+.yl-team .yt-service h3{font:normal 24px/1.25 Georgia,serif;color:#103b60;margin:0 0 10px}
+.yl-team .yt-service ul{margin:0;padding-left:21px;text-align:left;list-style:disc}
+.yl-team .yt-service li{margin:6px 0;font:16px/1.6 Arial,sans-serif}
+.yl-team .yt-service li::marker{color:#00539f}
 </style>
 
 <div class="yl-team">
@@ -71,6 +76,13 @@ permalink: /team/
           <a href="https://orcid.org/0000-0002-3500-0305">ORCID</a>
           <a href="https://www.udel.edu/academics/colleges/canr/departments/animal-and-food-sciences/faculty-staff/alexander-yitbarek/">UD faculty profile</a>
         </div>
+        <section class="yt-service" aria-labelledby="yt-service-title">
+          <h3 id="yt-service-title">Professional activities</h3>
+          <ul>
+            <li><a href="https://www.sciencedirect.com/journal/poultry-science/about/editorial-board">Section Editor, <i>Poultry Science</i></a></li>
+            <li><a lang="fr" href="https://www.cripa.center/en/membres">Centre de Recherche en Infectiologie Porcine et Avicole (CRIPA)</a></li>
+          </ul>
+        </section>
       </div>
     </section>
     <section class="yt-block" aria-labelledby="yt-current">
