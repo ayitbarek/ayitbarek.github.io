@@ -54,6 +54,16 @@ permalink: /research/
 .yr .yr-list .yr-paper a{font-size:19px;line-height:1.32}
 .yr .yr-list .yr-paper small{font-size:14px;margin-top:7px}
 .yr .yr-list .yr-paper small b{color:#00539f}
+.yr .yr-lead{display:grid;grid-template-columns:minmax(0,1fr)  min(16%,150px);column-gap:4%;align-items:center}
+.yr .yr-lead::before{content:"";grid-column:2;grid-row:1/3;width:100%;aspect-ratio:160/148;background:center/contain no-repeat url("data:image/svg+xml;base64,PHN2ZyB4bWxuczp4bGluaz0iaHR0cDovL3d3dy53My5vcmcvMTk5OS94bGluayIgeG1sbnM9Imh0dHA6Ly93d3cudzMub3JnLzIwMDAvc3ZnIiB2aWV3Qm94PSIwIDAgMTYwIDE0OCIgd2lkdGg9IjE2MCIgaGVpZ2h0PSIxNDgiIGZpbGw9Im5vbmUiIHN0cm9rZS1saW5lY2FwPSJyb3VuZCIgc3Ryb2tlLWxpbmVqb2luPSJyb3VuZCI+CjxjaXJjbGUgY3g9Ijc5IiBjeT0iNzQiIHI9IjYxIiBmaWxsPSIjZWFmN2ZmIiBvcGFjaXR5PSIuNSIvPgo8ZyB0cmFuc2Zvcm09InRyYW5zbGF0ZSg2MyA2OSkgcm90YXRlKDM1KSIgc3Ryb2tlPSIjMzM3YmIwIiBzdHJva2Utd2lkdGg9IjIuNiI+CjxwYXRoIGQ9Ik0tMTQgLTYzSDE0IE0tMTcgLTU1SDE3IE0tMTQgLTQ3SDE0IE0tNSAtMzlINSBNLTUgLTIySDUgTS0xNSAtMTRIMTUgTS0xNyAtNkgxNyBNLTE1IDJIMTUgTS04IDEwSDggTS03IDI3SDcgTS0xNCAzNUgxNCBNLTE3IDQzSDE3IE0tMTQgNTFIMTQgTS05IDU5SDkiLz4KPHBhdGggc3Ryb2tlPSIjZWZiOTAwIiBzdHJva2Utd2lkdGg9IjQiIGQ9Ik0tMTUgLTU1SDE1IE0tMTQgMkgxNCBNLTE2IDQzSDE2Ii8+CjxwYXRoIHN0cm9rZT0iIzQ2OWFjZiIgc3Ryb2tlLXdpZHRoPSI2IiBkPSJNLTkgLTcxQy0zNyAtMzIgMTcgLTM0IDE3IC02Uy0xNyAxNCAtMTcgNDNRLTE3IDU4IC00IDY1Ii8+CjxwYXRoIHN0cm9rZT0iIzA3NTY5OCIgc3Ryb2tlLXdpZHRoPSI2IiBkPSJNOSAtNzFDMzcgLTMyIC0xNyAtMzQgLTE3IC02UzE3IDE0IDE3IDQzUTE3IDU4IDQgNjUiLz4KPC9nPgo8ZyB0cmFuc2Zvcm09InRyYW5zbGF0ZSgxMDggOTYpIHJvdGF0ZSgxMikiIHN0cm9rZT0iIzA2NGQ4OSIgc3Ryb2tlLXdpZHRoPSIyLjUiPgo8cGF0aCBkPSJNLTYgMUwtMjAgLTE1TTYgMUwyMCAtMTVNLTYgMEg2TS02IDVINiIvPgo8ZyBmaWxsPSIjZmZmIj4KPGcgaWQ9ImFybSI+PHJlY3QgeD0iLTEwIiB5PSIyIiB3aWR0aD0iOSIgaGVpZ2h0PSIzMyIgcng9IjQuNSIvPjxwYXRoIGQ9Ik0tOSAxOEgtMiIvPgo8ZyB0cmFuc2Zvcm09InJvdGF0ZSgtNDEpIj48cmVjdCB4PSItOSIgeT0iLTQ0IiB3aWR0aD0iOSIgaGVpZ2h0PSIzNyIgcng9IjQuNSIvPjxyZWN0IHg9Ii0yMSIgeT0iLTQ0IiB3aWR0aD0iOSIgaGVpZ2h0PSIzMyIgcng9IjQuNSIgZmlsbD0iIzgzYzVlYyIvPjxwYXRoIGQ9Ik0tMjAgLTI3SC0xIi8+PHBhdGggZD0iTS0yMSAtMzVWLTQwYTQuNSA0LjUgMCAwIDEgOSAwdjVaIE0tOSAtMzVWLTQwYTQuNSA0LjUgMCAwIDEgOSAwdjVaIiBmaWxsPSIjZmZkMjAwIi8+PC9nPjwvZz4KPHVzZSB4bGluazpocmVmPSIjYXJtIiB0cmFuc2Zvcm09InNjYWxlKC0xIDEpIi8+CjwvZz48L2c+CjxnIHN0cm9rZT0iIzMxN2FiMSIgc3Ryb2tlLXdpZHRoPSIyLjUiPjxjaXJjbGUgY3g9IjMwIiBjeT0iMzMiIHI9IjUiIGZpbGw9IiNmZmRiNTAiLz48Y2lyY2xlIGN4PSIxMzQiIGN5PSIzNyIgcj0iNCIgZmlsbD0iI2ZmZiIvPjxjaXJjbGUgY3g9IjYxIiBjeT0iMTI3IiByPSIzIiBmaWxsPSIjZmZmIi8+PC9nPgo8L3N2Zz4K")}
+.yr .yr-lead .yr-by{grid-column:1;grid-row:1;align-self:end}
+.yr .yr-lead h1{grid-column:1;grid-row:2;align-self:start}
+.yr .yr-lead .yr-intro{grid-column:1/-1}
+@media(max-width:600px){
+ .yr .yr-lead{grid-template-columns:minmax(0,1fr) 23%}
+ .yr .yr-lead h1{font-size:clamp(28px,10vw,48px)}
+ .yr .yr-lead .yr-by{font-size:clamp(15px,4.2vw,17px)}
+}
 </style>
 <div class="yr">
   <section class="yr-lead">
@@ -167,7 +177,7 @@ permalink: /research/
     toggle.textContent=paused?'Play':'Pause';
     list.setAttribute('aria-live',paused?'polite':'off');
     if(paused||hover||list.contains(document.activeElement)||document.hidden)return;
-    timer=setTimeout(()=>{index=(index+1)%total;render();schedule();},10000);
+    timer=setTimeout(()=>{index=(index+1)%total;render();schedule();},5000);
   }
   function step(delta){
     paused=true;
