@@ -19,15 +19,15 @@ permalink: /Funding/
 .ysupport .ys-logos li{display:block;flex:0 0 31%;min-width:0;margin:0;padding:0;text-align:center}
 .ysupport a{color:#004b89;text-decoration:underline;text-underline-offset:4px;text-decoration-thickness:1px}
 .ysupport a:focus-visible{outline:3px solid #00539f;outline-offset:5px}
-.ysupport .ys-logos a{display:flex;align-items:center;flex-direction:column;gap:14px;text-align:center;font:600 16px/1.45 Arial,sans-serif;text-decoration:none}
+.ysupport .ys-logos div{display:flex;align-items:center;flex-direction:column;gap:14px;text-align:center;font:600 16px/1.45 Arial,sans-serif;text-decoration:none}
 .ysupport .ys-logos img{display:block;height:104px;width:100%;object-fit:contain;margin:0;padding:0;box-shadow:none;border:0}
-.ysupport .ys-logos span{max-width:30ch;text-wrap:balance}
-.ysupport a:hover,.ysupport .ys-logos a:hover span{text-decoration:underline;text-underline-offset:4px}
+.ysupport .ys-logos small{display:block;margin-top:5px;font:normal 15px/1.4 Arial,sans-serif;color:#203a4e}.ysupport .ys-logos span{max-width:30ch;text-wrap:balance}
+.ysupport a:hover{text-decoration:underline;text-underline-offset:4px}
 .ysupport .ys-end{border-top:1px solid #c8dbe8;padding:30px 0}
 .ysupport .ys-end p{margin-top:12px;max-width:78ch}
 .ysupport .ys-links{display:flex;flex-wrap:wrap;gap:10px 28px;font-weight:bold;font-size:16px}
 @media(max-width:850px){.ysupport .ys-logos li{flex-basis:48%}}
-@media(max-width:540px){.ysupport .ys-logos li{flex-basis:100%}.ysupport .ys-logos{gap:30px;padding:30px 0}.ysupport .ys-logos img{height:88px}.ysupport .ys-logos a{gap:9px}}
+@media(max-width:540px){.ysupport .ys-logos li{flex-basis:100%}.ysupport .ys-logos{gap:30px;padding:30px 0}.ysupport .ys-logos img{height:88px}.ysupport .ys-logos div{gap:9px}}
 </style>
 <div class="ysupport">
 <div class="ys-head">
@@ -37,11 +37,11 @@ permalink: /Funding/
 </div>
 <div class="ys-body">
 <ul class="ys-logos" aria-label="Research funders">
-<li><a href="https://www.udel.edu/"><img src="/Images/UDLogo.jpg" style="max-width:230px" alt=""><span>University of Delaware</span></a></li>
-<li><a href="https://www.nifa.usda.gov/"><img src="/Images/USDA_NIFA.jpg" style="max-width:102px" alt=""><span>USDA National Institute of Food and Agriculture</span></a></li>
-<li><a href="https://de-epscor.org/"><img src="/Images/DE_EPSCoR.png" style="max-width:188px" alt=""><span>Delaware EPSCoR</span></a></li>
-<li><a href="https://nserc.canada.ca/en"><img src="/Images/NSERC.png" style="max-width:228px" alt=""><span>Natural Sciences and Engineering Research Council of Canada</span></a></li>
-<li><a href="https://cp-rc.ca/en"><img src="/Images/cprc.png" style="max-width:210px" alt=""><span>Canadian Poultry Research Council</span></a></li>
+<li><div><img src="/Images/UDLogo.jpg" style="max-width:230px" alt=""><span>University of Delaware</span></div></li>
+<li><div><img src="/Images/USDA_NIFA.jpg" style="max-width:102px" alt=""><span>USDA National Institute of Food and Agriculture<small>Animal Health and Disease Research Capacity Program (Section 1433)</small></span></div></li>
+<li><div><img src="/Images/DE_EPSCoR.png" style="max-width:188px" alt=""><span>Delaware EPSCoR</span></div></li>
+<li><div><img src="/Images/NSERC.png" style="max-width:228px" alt=""><span>Natural Sciences and Engineering Research Council of Canada</span></div></li>
+<li><div><img src="/Images/cprc.png" style="max-width:210px" alt=""><span>Canadian Poultry Research Council</span></div></li>
 </ul>
 <div class="ys-end">
 <h2>Industry collaborators</h2>
