@@ -73,10 +73,18 @@
   location: Winnipeg, Manitoba, Canada
   url: https://www.anacan.org/education-and-events/annual-conference/past-proceedings/
   link_label: Proceedings archive
+- year: 2023
+  title: A comparison between two application strategies of a dual strain waterline probiotic during a mild necrotic enteritis challenge
+  authors: van der Klein S, Yitbarek A, Gibbs K
+  meeting: Poultry Science Association Annual Meeting
+  location: Philadelphia, Pennsylvania, USA
+  reference: Abstract 173
+  url: https://www.poultryscience.org/viewdocument/2023-psa-annual-meeting-abstract-bo
+  link_label: Abstract book
 - year: 2022
   title: 'The benefits of a direct fed microbials combination in reducing the severity of necrotic enteritis in broilers: a combined analysis'
   authors: van der Klein SAS, Selvaraj R, Yitbarek A, Gibbs K
-  meeting: Symposium on Gut Health in Production of Food
+  meeting: Symposium on Gut Health in Production of Food Animals
   location: St. Louis, Missouri, USA
 - year: 2021
   title: Effect of folic acid on the innate immune antiviral response in chicken fibroblast infected with IBDV
@@ -91,16 +99,57 @@
   authors: Uribe-Diaz S, Yitbarek A, Losada-Medina D, Ahmed M, Rodriguez-Lecompte JC
   meeting: Poultry Science Association Annual Meeting
   location: Virtual meeting
+  reference: Abstract 76
+- year: 2020
+  title: Effect of folic acid on the innate immune receptors in chicken B-lymphocytes infected with IBDV
+  authors: Uribe-Diaz S, Yitbarek A, Vallejo D, Losada D, Ahmed M, Rodriguez-Lecompte J
+  meeting: International Poultry Scientific Forum
+  location: Atlanta, Georgia, USA
+  reference: M47
 - year: 2019
   title: The effect of direct fed microbials application in the water on performance and gut microbial composition of broiler chickens
   authors: Yitbarek A, Gibbs K, Bernardeau M, Wang Q
   meeting: Poultry Science Association Annual Meeting
   location: Montreal, Quebec, Canada
+  reference: Abstract 316
 - year: 2019
   title: The effect of direct fed microbials in the feed on performance and gut microbial composition of broiler chickens with a mild necrotic enteritis challenge
   authors: Li W, Yitbarek A, Wang Q
   meeting: Poultry Science Association Annual Meeting
   location: Montreal, Quebec, Canada
+  reference: Abstract 317
+- year: 2019
+  title: Effect of 1,25(OH)₂D₃ on gene mRNA expression of innate immune Toll-like receptors, proteins signal adapters, RIG-I-like receptor, IFN type I, IFN-induced proteins, and proinflammatory cytokines on chicken fibroblast infected with IBDV
+  authors: Rodríguez-Lecompte JC, Jaime J, Vargas-Bermúdez DS, Yitbarek A, Reyes J
+  meeting: Western Poultry Disease Conference / ANECA Annual Convention
+  location: Puerto Vallarta, Jalisco, Mexico
+  reference: p. 219
+  url: https://aaap.memberclicks.net/assets/WPDC/WPDC_2019_final.pdf#page=251
+  link_label: Proceedings (PDF)
+- year: 2019
+  title: Chicken macrophages’ susceptibility and innate immune response to infectious bursal disease virus with the supplementation of 1,25(OH)₂D₃
+  authors: Rodriguez-Lecompte J, Jaime-Correa J, Vargas-Bermudez D, Yitbarek A, Reyes J
+  meeting: International Poultry Scientific Forum
+  location: Atlanta, Georgia, USA
+  reference: T158
+  url: https://southernpoultrysciencesociety.org/pdfs/19-SPSS-Abstract-Book.pdf
+  link_label: Proceedings (PDF)
+- year: 2018
+  title: Cecal digesta microbial activity in broiler chickens fed corn-soybean meal diets without or with yeast nucleotides upon challenge with Eimeria
+  authors: Leung H, Yitbarek A, Patterson R, Barta J, Kiarie E
+  meeting: International Poultry Scientific Forum
+  location: Atlanta, Georgia, USA
+  reference: Poster P284
+  url: https://southernpoultrysciencesociety.org/pdfs/2018AbstractBook.pdf#page=84
+  link_label: Proceedings (PDF)
+- year: 2017
+  title: Oral administration of PLGA-encapsulated CpG ODN and Campylobacter jejuni lysate reduces cecal colonization by C. jejuni in chickens
+  authors: Taha-Abdelaziz K, Hodgins D, Alkie T, Quinteiro-Filho W, Yitbarek A, Astill J, Sharif S
+  meeting: 16th Annual Meeting of the Canadian Animal Health Laboratorians Network
+  location: Guelph, Ontario, Canada
+  reference: p. 89
+  url: https://cahln-rctlsa.com/wp-content/uploads/2016/12/CAHLN2017-PROCEEDINGS-BOOKLET-FINAL.pdf#page=90
+  link_label: Proceedings (PDF)
 - year: 2015
   title: Vitamin D active form 1,25(OH)₂D₃ supplementation on Toll-like receptors, BCR, MHC II, cytokines and chemokine profile in chicken B cells
   authors: Rodriguez-Lecompte JC, Elad O, Reyes J, Yitbarek A, Sharif S, McKenna P
@@ -112,28 +161,50 @@
   authors: Rodriguez-Lecompte JC, Elad O, Reyes J, Yitbarek A, Sharif S, McKenna P
   meeting: Avian Immunology Research Group Meeting
   location: Guelph, Ontario, Canada
+- year: 2014
+  title: Innate immune response of chicken macrophages to Escherichia coli derived-LPS and Propionibacterium acnes and granulosum challenge
+  authors: Rodriguez-Lecompte J, Echeverry H, Yitbarek A, Parada-Gomez M
+  meeting: Western Poultry Disease Conference / ANECA Annual Convention
+  location: Puerto Vallarta, Jalisco, Mexico
+  reference: April 1–5
+  url: https://aaap.memberclicks.net/assets/WPDC/wpdc_2014.pdf#page=333
+  link_label: Proceedings (PDF)
 - year: 2013
   title: Supplementation of Vitamin D Isoforms at Different Levels on Innate Immune System mRNA Levels in Laying Hens
   authors: Yitbarek A, Rodriguez-Lecompte JC, Echeverry H, Matini E, Kim WK
   meeting: American Association of Avian Pathologists
   location: Chicago, Illinois, USA
   reference: ID 14863
+  url: https://aaap.memberclicks.net/assets/Archived_Annual_Meetings/2013_Annual_Meeting/2013%20aaap%20program%20booklet.pdf#page=10
+  link_label: Meeting program (PDF)
 - year: 2013
   title: Effect of low calcium and different levels of 1,25(OH)₂D₃ diets on mRNA expression of toll-like receptors, cytokines, and chemokine in broiler chickens
   authors: Rodriguez-Lecompte JC, Echeverry H, Yitbarek A, Matini E, Munyaka P, Kim WK
   meeting: American Association of Avian Pathologists
   location: Chicago, Illinois, USA
   reference: ID 14862
+  url: https://aaap.memberclicks.net/assets/Archived_Annual_Meetings/2013_Annual_Meeting/2013%20aaap%20program%20booklet.pdf#page=10
+  link_label: Meeting program (PDF)
+- year: 2013
+  title: Immune response of chicken B cells to yeast-derived products treated with lytic enzyme
+  authors: Echeverry H, Yitbarek A, Slominski B, Rodriguez-Lecompte JC
+  meeting: American Association of Avian Pathologists
+  location: Chicago, Illinois, USA
+  reference: Immunology/Tumor session
+  url: https://aaap.memberclicks.net/assets/Archived_Annual_Meetings/2013_Annual_Meeting/2013%20aaap%20program%20booklet.pdf#page=10
+  link_label: Meeting program (PDF)
 - year: 2012
   title: Prebiotics and symbiotics supplementation to pullets differentially regulate toll-like receptors and cytokines in the intestine and systemically
   authors: Yitbarek A, Echeverry H, Munyaka P, Alizadeh M, Kim WK, Rodríguez-Lecompte JC
   meeting: Poultry Science Association Annual Meeting
   location: Athens, Georgia, USA
+  reference: Abstract 81
 - year: 2012
   title: Effect of prebiotic, organic trace minerals, and a blend of pre- and probiotics on natural and acquired maternal antibodies in chicken pullets
   authors: Rodriguez-Lecompte JC, Munyaka P, Echeverry H, Alizadeh M, Yitbarek A, Guenter B, House J
   meeting: International Poultry Scientific Forum
   location: Atlanta, Georgia, USA
+  reference: M43
 - year: 2012
   title: Antibody-mediated immune responses in chicken fed prebiotic, organic trace minerals, and a blend of pre- and probiotics
   authors: Alizadeh M, Yitbarek A, Echeverry H, Munyaka P, Slominski B, Rodríguez-Lecompte JC
@@ -150,24 +221,52 @@
   meeting: ADSA–AMPA–ASAS–CSAS–WSASAS Joint Annual Meeting
   location: Phoenix, Arizona, USA
   reference: Abstract 304
+- year: 2012
+  title: Antibody-mediated immune response in chicken pullets fed diets supplemented with prebiotic, organic trace minerals, and a blend of pre- and probiotic
+  authors: Alizadeh M, Yitbarek A, Echeverry H, Munyaka P, Slominski B, Rodriguez-Lecompte JC
+  meeting: International Poultry Scientific Forum
+  location: Atlanta, Georgia, USA
+  reference: M67
 - year: 2011
   title: Toll-like receptors and cytokines profile of chicken challenged with Clostridium perfringens and fed organic diets supplemented with MOS
   authors: Yitbarek A, Brady J, Echeverry H, Sharif S, Guenter B, House JD, Rodríguez-Lecompte JC
   meeting: American Association of Avian Pathologists
   location: St. Louis, Missouri, USA
   reference: Abstract 392
+  url: https://www.aaap.info/assets/2011Program/aaap%20psa%20abstracts.pdf
+  link_label: Abstract book (PDF)
 - year: 2011
   title: Supplementation of broiler diets with functional yeast derivate macromolecules on local and systemic toll-like receptors and cytokines profiles
   authors: Yitbarek A, Echeverry H, Munyaka P, Carmelo-Jaimes G, Sharif S, Guenter W, House JD, Rodríguez-Lecompte JC
   meeting: Poultry Science Association Annual Meeting
   location: St. Louis, Missouri, USA
   reference: Abstract 260
+  url: https://www.aaap.info/assets/2011Program/aaap%20psa%20abstracts.pdf
+  link_label: Abstract book (PDF)
 - year: 2011
   title: Low inclusion of a blend of organic trace mineral (Zn, Cu, Fe, and Mn) to broiler chickens diet is able to regulate oxidative stress
-  authors: Echeverry H, Yitbarek A, Munyaka P, Alizadeh M, Wang P, O K, Rodríguez-Lecompte JC
+  authors: Echeverry H, Yitbarek A, Munyaka P, Alizadeh MA, Wang P, O K, Rodriguez-Lecompte JC, Camelo-Jaimes G
   meeting: Poultry Science Association Annual Meeting
   location: St. Louis, Missouri, USA
   reference: Abstract 136
+  url: https://www.aaap.info/assets/2011Program/aaap%20psa%20abstracts.pdf
+  link_label: Abstract book (PDF)
+- year: 2011
+  title: Performance and innate immune system responses of chickens fed with yeast-derived carbohydrates
+  authors: Munyaka P, Echeverry HM, Yitbarek A, Carmelo-Jaimes G, Sharif S, Guenter W, House JD, Rodriguez-Lecompte JC
+  meeting: Poultry Science Association Annual Meeting
+  location: St. Louis, Missouri, USA
+  reference: Abstract 261
+  url: https://www.aaap.info/assets/2011Program/aaap%20psa%20abstracts.pdf#page=72
+  link_label: Proceedings (PDF)
+- year: 2010
+  title: The effect of diet on methane emissions from liquid manure storage
+  authors: Huang Q, Kebreab E, Yitbarek A, Sparling B, Tenuta M, Nyachoti CM
+  meeting: Canadian Society of Soil Science and Canadian Society of Agronomy Joint Conference
+  location: Saskatoon, Saskatchewan, Canada
+  reference: June 20–24
+  url: https://agronomycanada.com/download/meetings/past_meetings/2010%20CSA%20CSSS%20Joint%20Conference%20Proceedings.pdf#page=106
+  link_label: Proceedings (PDF)
 - year: 2009
   title: Evaluation of phosphorus excretion model in sows
   authors: Kebreab E, Yitbarek A, France J, Nyachoti CM
