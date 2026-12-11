@@ -29,6 +29,7 @@ permalink: /publications/
 .yp h2{font:normal clamp(21px,1.75vw,27px)/1.27 Georgia,serif;color:#103b60;max-width:76ch}
 .yp .yp-auth{font-size:16px;line-height:1.5;margin:9px 0;color:#344f65}
 .yp .yp-cite{font-size:16px}
+.yp .yp-cite:has(+ .yp-cite),.yp .yp-cite + .yp-cite{border-left:3px solid #badefa;padding-left:12px;margin-top:10px}
 .yp .yp-review{border-left:3px solid #ffd200;padding-left:9px;font:bold 14px/1.45 Arial,sans-serif;margin-bottom:10px;color:#244d68}
 .yp a{color:#00539f;text-decoration:underline;text-underline-offset:3px;margin-left:10px}
 .yp a:hover{color:#003354}
@@ -95,16 +96,27 @@ permalink: /publications/
         <button type="button">Clear filters</button>
       </div>
       <p class="yp-count" role="status" aria-live="polite"></p>
-{% assign conference_records = site.data.abstracts %}
-{% for item in conference_records %}
+{% assign titles = site.data.abstracts | group_by: "title" %}
+{% for work in titles %}
+{% assign years = work.items | group_by: "year" %}
+{% for edition in years %}
+{% assign teams = edition.items | group_by: "authors" %}
+{% for team in teams %}
+{% assign item = team.items | first %}
       <article data-year="{{ item.year | escape }}">
         <div class="yp-year">{{ item.year | escape }}</div>
         <div>
           <h3>{{ item.title | escape | replace: 'Clostridium perfringens', '<i>Clostridium perfringens</i>' }}</h3>
           <p class="yp-auth">{{ item.authors | escape | replace: 'Yitbarek A', '<strong>Yitbarek A</strong>' }}</p>
-          <p class="yp-cite"><i>{{ item.meeting | escape }}</i>{% if item.location %} · {{ item.location | escape }}{% endif %}{% if item.reference %} · {{ item.reference | escape }}{% endif %}{% if item.url %} <a href="{{ item.url | escape }}">{{ item.link_label | escape }}</a>{% endif %}</p>
+{% assign previous_url = '' %}
+{% for talk in team.items %}
+          <p class="yp-cite"><i>{{ talk.meeting | escape }}</i>{% if talk.location %} · {{ talk.location | escape }}{% endif %}{% if talk.reference %} · {{ talk.reference | escape }}{% endif %}{% if talk.url %}{% unless talk.url == previous_url %} <a href="{{ talk.url | escape }}">{{ talk.link_label | escape }}</a>{% endunless %}{% endif %}</p>
+{% assign previous_url = talk.url %}
+{% endfor %}
         </div>
       </article>
+{% endfor %}
+{% endfor %}
 {% endfor %}
     </section>
   </div>
