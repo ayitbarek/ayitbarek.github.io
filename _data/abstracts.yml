@@ -106,6 +106,14 @@
   meeting: International Poultry Scientific Forum
   location: Atlanta, Georgia, USA
   reference: M47
+- year: 2020
+  title: A within-host mathematical model to assess the chicken immune response to influenza A (H9N2) virus vaccination and infection
+  authors: Xie XT, Yitbarek A, Astill J, Singh S, Khan SU, Poljak Z, Sharif S, Greer A
+  meeting: 19th International Congress on Infectious Diseases
+  location: ''
+  reference: Published abstract 1204 · International Journal of Infectious Diseases 101 (S1), 497
+  url: https://doi.org/10.1016/j.ijid.2020.09.1295
+  link_label: Abstract DOI
 - year: 2019
   title: The effect of direct fed microbials application in the water on performance and gut microbial composition of broiler chickens
   authors: Yitbarek A, Gibbs K, Bernardeau M, Wang Q
@@ -142,6 +150,46 @@
   reference: September 18–19, 2019 · Conference presentation
   url: https://pubmed.ncbi.nlm.nih.gov/38300654/
   link_label: Citing article (PubMed)
+- year: 2019
+  title: A within-host compartmental model of influenza A (H9N2) virus infection dynamics and immune response in chickens
+  authors: Xie XT, Bekele-Yitbarek A, Khan SU, Poljak Z, Sharif S, Greer AL
+  meeting: 7th International Conference on Infectious Disease Dynamics
+  location: Charleston, South Carolina, USA
+  reference: December · Poster
+  url: https://www.osstf.on.ca/-/media/Provincial/Documents/Public-Education/safety-for-all/osstf-feeso-proposals-updates-and-commissioned-reports/expert-report-of-dr-amy-greer-00635507xd59fb.ashx?sc_lang=en-CA#page=18
+  link_label: Presentation record
+- year: 2019
+  title: A within-host model of H9N2 avian influenza virus infection and type-I interferon dynamics in chickens
+  authors: Xie XT, Bekele-Yitbarek A, Khan SU, Poljak Z, Sharif S, Greer AL
+  meeting: 5th AMMCS International Conference
+  location: Waterloo, Ontario, Canada
+  reference: August · Oral presentation
+  url: https://www.osstf.on.ca/-/media/Provincial/Documents/Public-Education/safety-for-all/osstf-feeso-proposals-updates-and-commissioned-reports/expert-report-of-dr-amy-greer-00635507xd59fb.ashx?sc_lang=en-CA#page=18
+  link_label: Presentation record
+- year: 2019
+  title: A within-host model of H9N2 avian influenza virus infection and type-I interferon dynamics in chickens
+  authors: Xie XT, Bekele-Yitbarek A, Khan SU, Poljak Z, Sharif S, Greer AL
+  meeting: Ontario Veterinary College Graduate Research Symposium
+  location: Guelph, Ontario, Canada
+  reference: June · Oral presentation
+  url: https://www.osstf.on.ca/-/media/Provincial/Documents/Public-Education/safety-for-all/osstf-feeso-proposals-updates-and-commissioned-reports/expert-report-of-dr-amy-greer-00635507xd59fb.ashx?sc_lang=en-CA#page=18
+  link_label: Presentation record
+- year: 2019
+  title: A within-host model of H9N2 avian influenza virus infection and type-I interferon dynamics in chickens
+  authors: Xie XT, Bekele-Yitbarek A, Khan SU, Poljak Z, Sharif S, Greer AL
+  meeting: Centre for Public Health and Zoonoses Annual Symposium
+  location: Guelph, Ontario, Canada
+  reference: May · Poster
+  url: https://www.osstf.on.ca/-/media/Provincial/Documents/Public-Education/safety-for-all/osstf-feeso-proposals-updates-and-commissioned-reports/expert-report-of-dr-amy-greer-00635507xd59fb.ashx?sc_lang=en-CA#page=18
+  link_label: Presentation record
+- year: 2019
+  title: A within-host model of H9N2 avian influenza virus infection and type-I interferon dynamics in chickens
+  authors: Xie XT, Bekele-Yitbarek A, Khan SU, Poljak Z, Sharif S, Greer AL
+  meeting: Canadian Association for Veterinary Epidemiology and Preventive Medicine
+  location: Saint-Hyacinthe, Quebec, Canada
+  reference: May · Poster
+  url: https://www.osstf.on.ca/-/media/Provincial/Documents/Public-Education/safety-for-all/osstf-feeso-proposals-updates-and-commissioned-reports/expert-report-of-dr-amy-greer-00635507xd59fb.ashx?sc_lang=en-CA#page=18
+  link_label: Presentation record
 - year: 2018
   title: Cecal digesta microbial activity in broiler chickens fed corn-soybean meal diets without or with yeast nucleotides upon challenge with Eimeria
   authors: Leung H, Yitbarek A, Patterson R, Barta J, Kiarie E
@@ -150,6 +198,14 @@
   reference: Poster P284
   url: https://southernpoultrysciencesociety.org/pdfs/2018AbstractBook.pdf#page=84
   link_label: Proceedings (PDF)
+- year: 2018
+  title: A within-host model of H9N2 avian influenza virus infection kinetics in chickens
+  authors: Xie XT, Bekele-Yitbarek A, Khan SU, Poljak Z, Sharif S, Greer AL
+  meeting: Conference for Research Workers in Animal Disease
+  location: Chicago, Illinois, USA
+  reference: December · Oral presentation
+  url: https://www.osstf.on.ca/-/media/Provincial/Documents/Public-Education/safety-for-all/osstf-feeso-proposals-updates-and-commissioned-reports/expert-report-of-dr-amy-greer-00635507xd59fb.ashx?sc_lang=en-CA#page=18
+  link_label: Presentation record
 - year: 2017
   title: Oral administration of PLGA-encapsulated CpG ODN and Campylobacter jejuni lysate reduces cecal colonization by C. jejuni in chickens
   authors: Taha-Abdelaziz K, Hodgins D, Alkie T, Quinteiro-Filho W, Yitbarek A, Astill J, Sharif S
@@ -158,6 +214,30 @@
   reference: p. 89
   url: https://cahln-rctlsa.com/wp-content/uploads/2016/12/CAHLN2017-PROCEEDINGS-BOOKLET-FINAL.pdf#page=90
   link_label: Proceedings (PDF)
+- year: 2017
+  title: Ex vivo epigenetic effect of folic acid on the proximal promoter area and mRNA gene expression of chicken embryonic primary B cell receptors
+  authors: Rodriguez-Lecompte J, Elad O, Sharif S, Yitbarek A, Bishop R
+  meeting: Poultry Science Association Annual Meeting
+  location: Orlando, Florida, USA
+  reference: Poultry Science 96 (E-Suppl. 1) · Abstract 242
+- year: 2017
+  title: The effect of selenium on the expression of anti-viral genes in chickens
+  authors: Shojadoost B, Sefton AET, Bekele-Yitbarek A, Barjesteh N, Laursen A, Taha Abd Abdelaziz K, Brennan K, Price K, Smith T, Sharif S
+  meeting: Poultry Science Association Annual Meeting
+  location: Orlando, Florida, USA
+  reference: Poultry Science 96 (E-Suppl. 1) · Poster 361P
+- year: 2017
+  title: Role of selenium enriched yeast in enhancement of immunogenicity and efficacy of vaccines against low pathogenic avian influenza virus (H9N2) in chickens
+  authors: Shojadoost B, Sefton AET, Bekele-Yitbarek A, Barjesteh N, Laursen A, Alkie T, Taha Abd Abdelaziz K, Shojadoost J, Price K, Smith T, Sharif S
+  meeting: Poultry Science Association Annual Meeting
+  location: Orlando, Florida, USA
+  reference: Poultry Science 96 (E-Suppl. 1) · Poster 376P
+- year: 2017
+  title: Role of selenium enriched yeast on low pathogenic avian influenza virus (H9N2) shedding in chickens
+  authors: Shojadoost B, Sefton AET, Bekele-Yitbarek A, Barjesteh N, Laursen A, Alkie T, Quinteiro-Filho W, Price K, Smith T, Sharif S
+  meeting: Poultry Science Association Annual Meeting
+  location: Orlando, Florida, USA
+  reference: Poultry Science 96 (E-Suppl. 1) · Poster 500P
 - year: 2015
   title: Vitamin D active form 1,25(OH)₂D₃ supplementation on Toll-like receptors, BCR, MHC II, cytokines and chemokine profile in chicken B cells
   authors: Rodriguez-Lecompte JC, Elad O, Reyes J, Yitbarek A, Sharif S, McKenna P
@@ -201,6 +281,26 @@
   reference: Immunology/Tumor session
   url: https://aaap.memberclicks.net/assets/Archived_Annual_Meetings/2013_Annual_Meeting/2013%20aaap%20program%20booklet.pdf#page=10
   link_label: Meeting program (PDF)
+- year: 2013
+  title: Immunological effects of Bacillus and Propionibacterium sp. direct-fed microbial strains in broilers chickens
+  authors: Waititu SM, Yitbarek A, Matini E, Echeverry H, Kiarie E, Nyachoti CM, Rodriguez-Lecompte JC
+  meeting: Poultry Science Association Annual Meeting
+  location: San Diego, California, USA
+  reference: Abstract 164
+- year: 2013
+  title: The effect of yeast-derived products on innate and humoral immune response of broiler chickens
+  authors: Alizadeh M, Yitbarek A, Echeverry H, Rodriguez-Lecompte JC, Slominski BA
+  meeting: Poultry Science Association Annual Meeting
+  location: San Diego, California, USA
+  reference: Abstract 166
+- year: 2013
+  title: Comparison between a needle-free injection device (NFID) and a needle-syringe (NS) for vaccinating beef calves against infectious bovine rhinotracheitis (IBR) and Clostridium chauvoei
+  authors: Rey MR, Rodriguez-Lecompte J, Undi M, Joseph T, Morrison J, Yitbarek A, Wittenberg K, Tremblay R, Ominski K
+  meeting: CSAS/CMSA Annual Meeting
+  location: Banff, Alberta, Canada
+  reference: Poster P04
+  url: https://www.asas.org/docs/default-source/default-document-library/final-program-book.pdf#page=11
+  link_label: Meeting program
 - year: 2012
   title: Prebiotics and symbiotics supplementation to pullets differentially regulate toll-like receptors and cytokines in the intestine and systemically
   authors: Yitbarek A, Echeverry H, Munyaka P, Alizadeh M, Kim WK, Rodríguez-Lecompte JC
