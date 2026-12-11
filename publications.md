@@ -51,7 +51,7 @@ permalink: /publications/
   <div class="yp-main">
     <div class="yp-switch" role="group" aria-label="Publication type" hidden>
       <button type="button" aria-controls="journals" aria-pressed="true">Journal articles</button>
-      <button type="button" aria-controls="abstracts" aria-pressed="false">Conference abstracts &amp; proceedings</button>
+      <button type="button" aria-controls="abstracts" aria-pressed="false">Conference Abstracts &amp; Proceedings</button>
     </div>
     <section id="journals" aria-labelledby="journals-title">
       <h2 class="yp-section" id="journals-title">Journal articles</h2>
@@ -88,15 +88,15 @@ permalink: /publications/
 {% endfor %}
     </section>
     <section id="abstracts" aria-labelledby="abstracts-title">
-      <h2 class="yp-section" id="abstracts-title">Selected conference abstracts &amp; proceedings</h2>
+      <h2 class="yp-section" id="abstracts-title">Conference Abstracts &amp; Proceedings</h2>
       <div class="yp-filters" hidden>
         <label>Search<input type="search" placeholder="Title, author, topic or venue"></label>
         <label>Year<select><option value="">All years</option></select></label>
         <button type="button">Clear filters</button>
       </div>
       <p class="yp-count" role="status" aria-live="polite"></p>
-{% assign selected = site.data.abstracts %}
-{% for item in selected %}
+{% assign conference_records = site.data.abstracts %}
+{% for item in conference_records %}
       <article data-year="{{ item.year | escape }}">
         <div class="yp-year">{{ item.year | escape }}</div>
         <div>
