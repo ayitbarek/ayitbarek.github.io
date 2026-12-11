@@ -38,7 +38,7 @@ permalink: /Funding/
 <div class="ys-body">
 <ul class="ys-logos" aria-label="Research funders">
 <li><div><img src="/Images/UDLogo.jpg" style="max-width:230px" alt=""><span>University of Delaware</span></div></li>
-<li><div><img src="/Images/USDA_NIFA.jpg" style="max-width:102px" alt=""><span>USDA National Institute of Food and Agriculture<small>Animal Health and Disease Research Capacity Program (Section 1433)</small></span></div></li>
+<li><div><img src="/Images/USDA_NIFA.jpg" style="max-width:102px" alt=""><span>USDA National Institute of Food and Agriculture</small></span></div></li>
 <li><div><img src="/Images/DE_EPSCoR.png" style="max-width:188px" alt=""><span>Delaware EPSCoR</span></div></li>
 <li><div><img src="/Images/NSERC.png" style="max-width:228px" alt=""><span>Natural Sciences and Engineering Research Council of Canada</span></div></li>
 <li><div><img src="/Images/cprc.png" style="max-width:210px" alt=""><span>Canadian Poultry Research Council</span></div></li>
