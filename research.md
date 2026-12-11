@@ -77,7 +77,7 @@ permalink: /research/
       <article>
         <span aria-hidden="true">01</span>
         <div><h3>Immunity to avian pathogenic <i>E. coli</i></h3>
-        <p>We study how chickens respond to avian pathogenic <i>Escherichia coli</i> (APEC). We look for immune responses that predict protection against colibacillosis and evaluate ways to reduce disease. Our research also investigates the role of IBV in the development of colibacilosis in chickens. </p></div>
+        <p>We study how chickens respond to avian pathogenic <i>Escherichia coli</i> (APEC). We look for immune responses that predict protection against colibacillosis and evaluate ways to reduce disease. Our research also investigates the role of IBV in the development of colibacillosis in chickens. </p></div>
       </article>
       <article>
         <span aria-hidden="true">02</span>
