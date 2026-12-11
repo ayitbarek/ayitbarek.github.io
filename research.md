@@ -42,6 +42,18 @@ permalink: /research/
 .yr .yr-mail img{width:97px;margin:-3px 0 0 -10px}
 .yr .yr-contact h2{font-size:clamp(22px,5.5vw,29px);overflow-wrap:anywhere}
 }
+
+.yr .yr-controls{display:flex;flex-wrap:wrap;align-items:center;gap:7px;margin:0 0 18px}
+.yr .yr-controls[hidden],.yr .yr-paper[hidden]{display:none!important}
+.yr .yr-controls button{color:#004b89;background:#fff;border:1px solid #9bbcd6;border-radius:5px;padding:0 10px;min-height:40px;min-width:41px;cursor:pointer;font:600 15px/1.3 Arial,sans-serif}
+.yr .yr-controls button:hover{background:#e1effb}
+.yr .yr-controls button:focus-visible{outline:3px solid #00539f;outline-offset:2px}
+.yr .yr-controls button:nth-child(2){min-width:83px}
+.yr .yr-list{display:flow-root;overflow-wrap:anywhere}
+.yr .yr-list .yr-paper{padding:0 0 16px;margin:0 0 16px}
+.yr .yr-list .yr-paper a{font-size:19px;line-height:1.32}
+.yr .yr-list .yr-paper small{font-size:14px;margin-top:7px}
+.yr .yr-list .yr-paper small b{color:#00539f}
 </style>
 <div class="yr">
   <section class="yr-lead">
@@ -80,9 +92,37 @@ permalink: /research/
     </section>
     <aside aria-labelledby="yr-reading">
       <h2 id="yr-reading">Selected publications</h2>
-      <p class="yr-paper"><a href="https://pubmed.ncbi.nlm.nih.gov/41468646/">Immune responses to <i>in ovo</i> mRNA vaccination against Marek’s disease</a><small>Shoja Doost et al. · Veterinary Immunology and Immunopathology · 2026</small></p>
-      <p class="yr-paper"><a href="https://pubmed.ncbi.nlm.nih.gov/41521228/">Early-life lactobacilli and gut immunity in broiler chickens</a><small>Sharma et al. · Scientific Reports · 2026</small></p>
-      <p class="yr-paper"><a href="https://pubmed.ncbi.nlm.nih.gov/43148357/">The broiler microbiome before and after <i>Campylobacter jejuni</i> infection</a><small>Sharma et al. · Poultry Science · Online 2026</small></p>
+      <div class="yr-controls" hidden>
+        <button type="button" aria-label="Previous paper" aria-controls="yr-papers">←</button>
+        <button type="button" aria-controls="yr-papers">Pause</button>
+        <button type="button" aria-label="Next paper" aria-controls="yr-papers">→</button>
+      </div>
+      <div class="yr-list" id="yr-papers" aria-live="off">
+{% assign shown = 0 %}
+{% for pub in site.data.publications %}
+{% assign title = pub.title | strip %}
+{% assign journal = pub.journal | strip %}
+{% assign state = pub.status | append: ' ' | append: journal | downcase %}
+{% assign patent = pub.patent_office | append: pub.patent_number | strip %}
+{% unless title == '' or patent != '' or state contains 'under review' or state contains 'submitted' or state contains 'in review' or state contains 'unpublished' %}
+{% assign doi = pub.doi | strip | remove_first: 'https://doi.org/' | remove_first: 'http://doi.org/' | remove_first: 'https://dx.doi.org/' | remove_first: 'http://dx.doi.org/' | remove_first: 'doi:' | strip %}
+{% assign prefix = doi | slice: 0, 3 %}
+{% assign link = '/publications/' %}
+{% if prefix == '10.' and doi contains '/' %}
+{% assign link = doi | prepend: 'https://doi.org/' %}
+{% elsif pub.pmid and pub.pmid != '' %}
+{% assign link = pub.pmid | prepend: 'https://pubmed.ncbi.nlm.nih.gov/' | append: '/' %}
+{% elsif title contains 'Efficacy of needle-free injection on antibody production' %}
+{% assign link = 'https://pubmed.ncbi.nlm.nih.gov/25829562/' %}
+{% else %}
+{% assign query = title | url_encode %}
+{% assign link = 'https://pubmed.ncbi.nlm.nih.gov/?term=' | append: query %}
+{% endif %}
+<p class="yr-paper"{% if shown >= 3 %} hidden{% endif %}><a href="{{ link | escape }}">{{ title | escape }}</a><small><b>{{ pub.year | escape }}</b>{% unless journal == '' %} · {{ journal | escape }}{% endunless %}</small></p>
+{% assign shown = shown | plus: 1 %}
+{% endunless %}
+{% endfor %}
+      </div>
       <a href="/publications/">All publications →</a>
     </aside>
   </div>
@@ -92,3 +132,77 @@ permalink: /research/
     <p>We work with university, government and industry partners on poultry health. To discuss a project, contact Alex Yitbarek at <a href="mailto:yitbarek@udel.edu">yitbarek@udel.edu</a>.</p>
   </section>
 </div>
+
+<script>
+(function(){
+  const list=document.getElementById('yr-papers');
+  if(!list)return;
+  const controls=list.previousElementSibling;
+  const [previous,toggle,next]=controls.querySelectorAll('button');
+  const seen=new Set(),papers=[];
+  for(const row of list.children){
+    const a=row.querySelector('a');
+    const title=a.textContent.trim().toLowerCase().replace(/[.\s]+$/,'');
+    const doi=a.href.startsWith('https://doi.org/')?a.href.toLowerCase():null;
+    if(seen.has(title)||(doi&&seen.has(doi)))continue;
+    seen.add(title);
+    if(doi)seen.add(doi);
+    row.hidden=false;
+    papers.push(row);
+  }
+  for(let i=papers.length-1;i>0;i--){
+    const j=Math.floor(Math.random()*(i+1));
+    [papers[i],papers[j]]=[papers[j],papers[i]];
+  }
+  const total=papers.length;
+  if(total<=3){list.replaceChildren(...papers);return;}
+  let index=0,timer,hover=false;
+  const motion=window.matchMedia('(prefers-reduced-motion: reduce)');
+  let paused=motion.matches;
+  function render(){
+    list.replaceChildren(papers[index],papers[(index+1)%total],papers[(index+2)%total]);
+  }
+  function schedule(){
+    clearTimeout(timer);
+    toggle.textContent=paused?'Play':'Pause';
+    list.setAttribute('aria-live',paused?'polite':'off');
+    if(paused||hover||list.contains(document.activeElement)||document.hidden)return;
+    timer=setTimeout(()=>{index=(index+1)%total;render();schedule();},3000);
+  }
+  function step(delta){
+    paused=true;
+    index=(index+total+delta)%total;
+    render();schedule();
+  }
+  previous.onclick=()=>step(-1);
+  next.onclick=()=>step(1);
+  toggle.onclick=()=>{paused=!paused;schedule();};
+  list.addEventListener('pointerenter',e=>{if(e.pointerType==='mouse'){hover=true;schedule();}});
+  list.addEventListener('pointerleave',()=>{hover=false;schedule();});
+  list.addEventListener('focusin',schedule);
+  list.addEventListener('focusout',()=>queueMicrotask(schedule));
+  document.addEventListener('visibilitychange',schedule);
+  motion.addEventListener('change',e=>{if(e.matches){paused=true;schedule();}});
+  controls.hidden=false;
+  render();schedule();
+  // Reserve the tallest three-paper grouping so the links below stay put.
+  let lastWidth=0;
+  function reserve(){
+    const width=list.getBoundingClientRect().width;
+    if(!width||width===lastWidth)return;
+    lastWidth=width;
+    const sample=list.cloneNode(false);
+    sample.removeAttribute('id');
+    sample.setAttribute('aria-hidden','true');
+    sample.style.cssText='position:absolute;visibility:hidden;pointer-events:none;overflow:hidden;height:0;width:'+width+'px';
+    sample.append(...papers.map(p=>p.cloneNode(true)));
+    list.after(sample);
+    const h=Array.from(sample.children,p=>p.getBoundingClientRect().height+parseFloat(getComputedStyle(p).marginBottom));
+    sample.remove();
+    list.style.minHeight=Math.ceil(Math.max(...h.map((v,i)=>v+h[(i+1)%total]+h[(i+2)%total])))+'px';
+  }
+  if('ResizeObserver' in window)new ResizeObserver(reserve).observe(list);
+  else window.addEventListener('resize',reserve);
+  reserve();
+})();
+</script>
