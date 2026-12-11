@@ -26,7 +26,7 @@ news:
   month: July
   kind: Award
   headline: Congratulations, Sadique!
-  body: Sadique Abdallah received a travel award from ANFS (UD) and The Poultry Science Association to present his work at the annual poultry science association meeting in Toronto, Canada. Congratulations, Sadique!
+  body: Sadique Abdallah received a travel award from ANFS (UD) and The Poultry Science Association to present his work at the annual Poultry Science Association (PSA) meeting in Toronto, Canada. Congratulations, Sadique!
 - year: 2026
   month: April
   kind: Conference
