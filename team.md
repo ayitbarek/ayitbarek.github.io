@@ -84,7 +84,6 @@ permalink: /team/
         <h2 id="yt-alex">Dr. Alex Yitbarek</h2>
         <p class="yt-title">Assistant Professor, Avian Health Biology</p>
         <p class="yt-bio">Dr. Yitbarek studies how poultry respond to infection and vaccination. His research examines how pathogens and the microbiome interact with the immune system in the gut and respiratory tract. He also investigates ways to deliver vaccines before and after hatch.</p>
-</a>
 <a href="https://orcid.org/0000-0002-3500-0305" target="_blank" rel="noopener">
   <img src="https://orcid.org/assets/vectors/orcid.logo.icon.svg"
        width="18" height="18" alt="" style="vertical-align:middle"> ORCID
