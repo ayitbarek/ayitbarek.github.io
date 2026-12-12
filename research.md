@@ -168,20 +168,59 @@ permalink: /research/
   let index=0,timer,hover=false;
   const motion=window.matchMedia('(prefers-reduced-motion: reduce)');
   let paused=motion.matches;
+  const viewport=document.createElement('div');
+  viewport.style.overflow='hidden';
+  const track=document.createElement('div');
+  track.style.display='flow-root';
+  viewport.append(track);
+  list.replaceChildren(viewport);
   function render(){
-    list.replaceChildren(papers[index],papers[(index+1)%total],papers[(index+2)%total]);
+    track.replaceChildren(papers[index],papers[(index+1)%total],papers[(index+2)%total]);
+  }
+  let finishRoll;
+  function advance(delta){
+    if(finishRoll)finishRoll();
+    index=(index+total+delta)%total;
+    if(motion.matches || !track.animate){render();return;}
+    const oldHeight=track.getBoundingClientRect().height;
+    if(delta>0)track.append(papers[(index+2)%total]);
+    else track.prepend(papers[index]);
+    const rows=track.children;
+    const firstTop=rows[0].getBoundingClientRect().top;
+    const distance=rows[1].getBoundingClientRect().top-firstTop;
+    const newHeight=delta>0 ? track.getBoundingClientRect().height-distance : rows[3].getBoundingClientRect().top-firstTop;
+    const timing={duration:1800,easing:'cubic-bezier(0.45, 0, 0.55, 1)',fill:'both'};
+    const leaving=delta>0 ? rows[0] : rows[3];
+    const entering=delta>0 ? rows[3] : rows[0];
+    const fadeOut=leaving.animate([{opacity:1},{opacity:0}],timing);
+    const fadeIn=entering.animate([{opacity:0},{opacity:1}],timing);
+    const shift=track.animate([
+      {transform:'translateY('+ (delta>0 ? 0 : -distance) +'px)'},
+      {transform:'translateY('+ (delta>0 ? -distance : 0) +'px)'}
+    ],timing);
+    const clip=viewport.animate([{height:oldHeight+'px'},{height:newHeight+'px'}],timing);
+    finishRoll=()=>{
+      shift.onfinish=null;
+      render();
+      fadeOut.cancel();
+      fadeIn.cancel();
+      shift.cancel();
+      clip.cancel();
+      finishRoll=null;
+      schedule();
+    };
+    shift.onfinish=finishRoll;
   }
   function schedule(){
     clearTimeout(timer);
     toggle.textContent=paused?'Play':'Pause';
     list.setAttribute('aria-live',paused?'polite':'off');
-    if(paused||hover||list.contains(document.activeElement)||document.hidden)return;
-    timer=setTimeout(()=>{index=(index+1)%total;render();schedule();},5000);
+    if(finishRoll||paused||hover||list.contains(document.activeElement)||document.hidden)return;
+    timer=setTimeout(()=>{advance(1);schedule();},5000);
   }
   function step(delta){
     paused=true;
-    index=(index+total+delta)%total;
-    render();schedule();
+    advance(delta);schedule();
   }
   previous.onclick=()=>step(-1);
   next.onclick=()=>step(1);
