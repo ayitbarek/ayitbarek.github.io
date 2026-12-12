@@ -1,6 +1,6 @@
 ---
 layout: default
-title: Resources
+title: Lab Resources
 permalink: /resources/
 ---
 {% raw %}
@@ -24,9 +24,9 @@ permalink: /resources/
 .resource-gate button {background:#00539b;color:white;border:0;border-radius:4px;cursor:pointer}
 </style>
 <div id="lab-resource-host" class="lab-resources">
-  <div class="resources-header"><h1>Resources</h1></div>
+  <div class="resources-header"><h1>Lab Resources</h1></div>
   <form class="resource-gate" id="resource-login">
-    <p>Enter the shared lab password to view these resources.</p>
+    <p>Enter the shared lab password to access our analysis workflows and reference materials.</p>
     <label for="lab-password">Lab password</label><br>
     <input type="password" id="lab-password" autocomplete="current-password" required>
     <button type="submit">Unlock resources</button>
@@ -58,6 +58,8 @@ form.addEventListener('submit', async event => {
     const plain = await crypto.subtle.decrypt({name:'AES-GCM', iv:bytes(packet.iv)}, key, bytes(packet.data));
     const fragment = document.createElement('template');
     fragment.innerHTML = new TextDecoder().decode(plain);
+    const heading = fragment.content.querySelector('.resources-header h1');
+    if (heading) heading.textContent = document.querySelector('#lab-resource-host h1').textContent;
     field.value = '';
     document.getElementById('lab-resource-host').replaceWith(fragment.content);
   } catch {
