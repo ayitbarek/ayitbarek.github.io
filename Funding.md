@@ -31,7 +31,6 @@ permalink: /Funding/
 </style>
 <div class="ysupport">
 <div class="ys-head">
-<p class="ys-by">Yitbarek Lab<br>University of Delaware</p>
 <h1>Funding</h1>
 <p class="ys-intro">We thank the organizations that have supported our research on how chickens respond to infection and vaccination, and how the microbiome and nutrition shape those responses.</p>
 </div>

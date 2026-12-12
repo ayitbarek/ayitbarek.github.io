@@ -20,7 +20,6 @@ permalink: /resources/
 
 <div class="lab-resources">
   <div class="resources-header">
-    <p>Yitbarek Lab · University of Delaware</p>
     <h1>Resources</h1>
   </div>
   <div class="resources-body">
