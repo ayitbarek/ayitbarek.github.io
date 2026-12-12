@@ -134,6 +134,7 @@ permalink: /research/
 {% endfor %}
       </div>
       <a href="/publications/">All publications →</a>
+     <p><a href="/resources/">Tools we use for 16S and RNA-seq analysis →</a></p>
     </aside>
   </div>
   <section class="yr-contact">
