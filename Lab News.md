@@ -23,6 +23,11 @@ news:
   link: https://pubmed.ncbi.nlm.nih.gov/43148357/
   label: Read the study
 - year: 2026
+  month: July
+  kind: Award
+  headline: Congratulations, Sadique!
+  body: Sadique Abdallah received a travel award from ANFS (UD) and The Poultry Science Association to present his work at the annual Poultry Science Association (PSA) meeting in Toronto, Canada.
+- year: 2026
   month: April
   kind: Conference
   headline: Poultry intestinal health in Istanbul
