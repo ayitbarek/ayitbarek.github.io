@@ -1,0 +1,27 @@
+name: Refresh Google Scholar
+on:
+  workflow_dispatch:
+  schedule:
+    - cron: '21 */4 * * *'
+permissions:
+  contents: write
+concurrency:
+  group: refresh-google-scholar
+jobs:
+  refresh:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: Fetch citation metrics
+        env:
+          SERPAPI_KEY: ${{ secrets.SERPAPI_KEY }}
+        run: python3 .github/scripts/scholar.py
+      - name: Save verified metrics
+        run: |
+          git config user.name github-actions[bot]
+          git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
+          git add assets/scholar/metrics.json
+          if ! git diff --cached --quiet; then
+            git commit -m "Refresh Google Scholar citation metrics"
+            git push
+          fi
