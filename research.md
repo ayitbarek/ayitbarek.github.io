@@ -216,7 +216,7 @@ permalink: /research/
     toggle.textContent=paused?'Play':'Pause';
     list.setAttribute('aria-live',paused?'polite':'off');
     if(finishRoll||paused||hover||list.contains(document.activeElement)||document.hidden)return;
-    timer=setTimeout(()=>{advance(1);schedule();},5000);
+    timer=setTimeout(()=>{advance(1);schedule();},8000);
   }
   function step(delta){
     paused=true;
