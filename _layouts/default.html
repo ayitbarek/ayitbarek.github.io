@@ -21,7 +21,23 @@
       .site-header .lab-brand img { width:126px; height:84px; }
     }
     .site-header .site-nav { align-items:center; gap:clamp(4px,1vw,16px); }
-    .site-header .page-link { position:relative; white-space:nowrap; padding:12px 7px; border:0; }
+    .site-header .page-link {
+      position:relative; white-space:nowrap; padding:12px 7px; border:0;
+      font-size:18px; border-radius:5px;
+      transition:transform .14s ease, box-shadow .14s ease, background-color .14s ease;
+    }
+    @media (hover:hover) and (pointer:fine) {
+      .site-header .page-link:hover {
+        background:#1269ad;
+        box-shadow:0 3px 0 #ffd200, 0 6px 8px rgba(0,30,60,.28);
+        transform:translateY(-2px);
+      }
+      .site-header .page-link:hover::after { opacity:0; }
+    }
+    .site-header .page-link:focus-visible { background:#1269ad; box-shadow:0 3px 0 #ffd200; }
+    @media (prefers-reduced-motion:reduce) {
+      .site-header .page-link, .site-header .page-link:hover { transition:none; transform:none; }
+    }
     .site-header .page-link[aria-current="page"]::after { content:""; position:absolute; bottom:3px; left:7px; width:26px; height:3px; background:#ffd200; }
     .site-header :focus-visible { outline:2px solid #ffd200; outline-offset:3px; }
     .site-header .hamburger { display:none; }
@@ -31,7 +47,7 @@
       .site-header .hamburger { display:inline-flex; align-items:center; gap:7px; min-height:44px; color:white; background:transparent; border:1px solid #a9cee7; border-radius:4px; padding:0 12px; font:600 16px Arial,sans-serif; cursor:pointer; }
       .site-header .site-nav { position:absolute; top:100%; left:0; right:0; display:none; box-sizing:border-box; width:100%; max-height:calc(100dvh - 101px); overflow:auto; background:#00539b; margin:0; padding:4px 16px 12px; }
       .site-header .site-nav.mobile-active { display:flex; flex-direction:column; align-items:stretch; gap:0; }
-      .site-header .page-link { display:block; font-size:16px; text-align:left; padding:14px 8px; }
+      .site-header .page-link { display:block; font-size:17px; text-align:left; padding:14px 8px; }
     }
   </style>
 </head>
