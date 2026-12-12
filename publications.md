@@ -52,6 +52,14 @@ permalink: /publications/
  .yp .yp-head h1{font-size:8.4vw;font-size:11.5cqi}
  .yp .yp-head .yp-by{font-size:clamp(15px,4.2vw,17px)}
 }
+
+.yp .scholar-metrics{max-width:560px;margin:0 0 28px;padding:18px;border:1px solid #bfd6e7;border-top:3px solid #00539f}
+.yp .scholar-metrics table{width:100%;border-collapse:collapse}
+.yp .scholar-metrics th,.yp .scholar-metrics td{text-align:right;padding:4px;border:0}
+.yp .scholar-metrics th:first-child{text-align:left}
+.yp .scholar-bars{display:flex;list-style:none;gap:3px;justify-content:space-between;margin:14px 0;padding:0}
+.yp .scholar-bars li{display:flex;flex:1;flex-direction:column;justify-content:flex-end;align-items:center;font-size:clamp(10px,2vw,14px)}
+.yp .scholar-bars span{display:block;width:65%;margin:4px 0;background:#00539f}
 </style>
 
 <div class="yp">
@@ -60,6 +68,17 @@ permalink: /publications/
     <h1>Publications</h1>
   </div>
   <div class="yp-main">
+    <section class="scholar-metrics" aria-labelledby="scholar-title">
+      <h2 id="scholar-title">Cited by</h2>
+      <p id="scholar-date">Google Scholar · supplied snapshot</p>
+      <div id="scholar-data">
+        <a href="https://scholar.google.com/citations?user=AcRho1QAAAAJ&amp;hl=en" target="_blank" rel="noopener">
+          <img src="{{ '/assets/snapshot.webp' | relative_url }}" width="536" height="612" style="max-width:100%;width:300px;height:auto" alt="Google Scholar snapshot. All time: 2,492 citations, h-index 29, i10-index 42. Since 2021: 1,775 citations, h-index 27, i10-index 39. View author profile.">
+        </a>
+      </div>
+      <a href="https://scholar.google.com/citations?user=AcRho1QAAAAJ&amp;hl=en" target="_blank" rel="noopener">View Google Scholar profile ↗</a>
+    </section>
+
     <div class="yp-switch" role="group" aria-label="Publication type" hidden>
       <button type="button" aria-controls="journals" aria-pressed="true">Journal articles</button>
       <button type="button" aria-controls="abstracts" aria-pressed="false">Conference Abstracts &amp; Proceedings</button>
@@ -167,5 +186,49 @@ permalink: /publications/
  keys.forEach((button,i)=>button.addEventListener('click',()=>{show(i);try{history.replaceState(null,'','#'+lists[i].id)}catch(e){}}));
  show(location.hash==='#abstracts'?1:0);
  bar.hidden=false;
+})();
+</script>
+
+<script>
+(async function showScholarMetrics() {
+  try {
+    const response = await fetch('https://raw.githubusercontent.com/ayitbarek/ayitbarek.github.io/HEAD/assets/scholar/metrics.json');
+    if (!response.ok) return;
+    const { rows, years, since, updated } = await response.json();
+    const validPair = pair => Array.isArray(pair) && pair.length === 2 && pair.every(n => Number.isInteger(n) && n >= 0);
+    if (rows.length !== 3 || !rows.every(validPair) || !years.length || !years.every(validPair)) return;
+    const table = document.createElement('table');
+    function cell(row, tag, value, scope) {
+      const el = document.createElement(tag);
+      el.textContent = value;
+      if (scope) el.scope = scope;
+      row.append(el);
+    }
+    const heading = table.createTHead().insertRow();
+    for (const text of ['Metric', 'All', 'Since ' + since]) cell(heading, 'th', text, 'col');
+    const body = table.createTBody();
+    const labels = ['Citations', 'h-index', 'i10-index'];
+    rows.forEach((values, i) => {
+      const row = body.insertRow();
+      cell(row, 'th', labels[i], 'row');
+      values.forEach(n => cell(row, 'td', n.toLocaleString()));
+    });
+    const chart = document.createElement('ul');
+    chart.className = 'scholar-bars';
+    chart.setAttribute('aria-label', 'Citations by year');
+    const max = Math.max(1, ...years.map(pair => pair[1]));
+    for (const [year, count] of years) {
+      const item = document.createElement('li');
+      const bar = document.createElement('span');
+      bar.style.height = (80 * count / max) + 'px';
+      item.append(String(count), bar, String(year));
+      item.setAttribute('aria-label', year + ': ' + count + ' citations');
+      chart.append(item);
+    }
+    document.getElementById('scholar-data').replaceChildren(table, chart);
+    document.getElementById('scholar-date').textContent = 'Google Scholar · updated ' + updated;
+  } catch {
+    // Keep the supplied snapshot and the direct profile link available.
+  }
 })();
 </script>
