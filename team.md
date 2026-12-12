@@ -85,10 +85,25 @@ permalink: /team/
         <p class="yt-title">Assistant Professor, Avian Health Biology</p>
         <p class="yt-bio">Dr. Yitbarek studies how poultry respond to infection and vaccination. His research examines how pathogens and the microbiome interact with the immune system in the gut and respiratory tract. He also investigates ways to deliver vaccines before and after hatch.</p>
         <div class="yt-links">
-          <a href="mailto:yitbarek@udel.edu">Email Alex</a>
-          <a href="/Images/YitbarekCV.pdf">CV (PDF)</a>
-          <a href="https://orcid.org/0000-0002-3500-0305">ORCID</a>
-          <a href="https://www.udel.edu/academics/colleges/canr/departments/animal-and-food-sciences/faculty-staff/alexander-yitbarek/">UD faculty profile</a>
+        <a href="mailto:yitbarek@udel.edu">
+  <span aria-hidden="true">✉</span> Email Alex
+</a>
+<a href="https://orcid.org/0000-0002-3500-0305" target="_blank" rel="noopener">
+  <img src="https://orcid.org/assets/vectors/orcid.logo.icon.svg"
+       width="18" height="18" alt="" style="vertical-align:middle"> ORCID
+</a>
+<a href="https://scholar.google.com/citations?user=AcRho1QAAAAJ&amp;hl=en" target="_blank" rel="noopener">
+  <img src="https://scholar.google.com/favicon.ico"
+       width="18" height="18" alt="" style="vertical-align:middle"> Google Scholar
+</a>
+<a href="https://www.researchgate.net/profile/Alexander-Yitbarek" target="_blank" rel="noopener">
+  <img src="https://www.google.com/s2/favicons?domain=www.researchgate.net&amp;sz=64"
+       width="18" height="18" alt="" style="vertical-align:middle"> ResearchGate
+</a>
+<a href="https://www.udel.edu/academics/colleges/canr/departments/animal-and-food-sciences/faculty-staff/alexander-yitbarek/" target="_blank" rel="noopener">
+  <img src="https://www.google.com/s2/favicons?domain=www.udel.edu&amp;sz=64"
+       width="18" height="18" alt="" style="vertical-align:middle"> UD faculty profile
+</a>
         </div>
         <section class="yt-service" aria-labelledby="yt-service-title">
           <h3 id="yt-service-title">Professional activities</h3>
