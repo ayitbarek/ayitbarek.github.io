@@ -105,12 +105,12 @@ permalink: /team/
         <article>
           <h3>Sadique Abdallah</h3>
           <p class="yt-role">PhD student · 2025–present</p>
-          <p>Sadique studies how interactions between poultry and their gut microbes influence intestinal health and productivity.</p>
+          <p>Infectious bronchitis virus (IBV) can make chickens more susceptible to colibacillosis, a disease caused by avian pathogenic Escherichia coli (APEC). Sadique studies why some chickens develop milder disease than others following exposure to IBV and APEC. The goal is to identify correlates of protection, measurable immune responses associated with a lower risk of disease or less severe illness. These markers could help us assess how well vaccines protect chickens against colibacillosis.</p>
         </article>
         <article>
           <h3>Da’Ja Moultrie</h3>
           <p class="yt-role">MSc student · 2026–present</p>
-          <p>Da’Ja investigates whether delivering feed additives <i>in ovo</i> can improve disease resistance in broiler chickens after hatch.</p>
+          <p>Da’Ja studies whether providing nutrients to the developing chick before hatch (<i>in ovo</i>) improves its ability to resist necrotic enteritis after hatch. The longer-term goal is to determine whether adjusting breeder hen diets can improve nutrient deposition in eggs and strengthen disease resistance in their offspring.</p>
         </article>
         <article>
           <h3>Jackson Carlisle</h3>
