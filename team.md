@@ -18,8 +18,11 @@ permalink: /team/
 .yl-team h1{font-size:clamp(46px,5.5vw,80px);letter-spacing:-.035em;margin-top:10px}
 .yl-team h1:after{display:block;content:"";width:72px;height:4px;background:#ffd200;margin-top:17px}
 .yl-team .yt-inner{margin:0 7%}
-.yl-team .yt-pi{display:grid;grid-template-columns:minmax(200px,26%) 1fr;gap:6%;align-items:center;margin:clamp(32px,4vw,60px) 0}
-.yl-team .yt-photo{display:block;width:100%;height:auto;max-width:305px;margin:0;padding:0;border:0;box-shadow:none}
+.yl-team .yt-pi{display:grid;grid-template-columns:minmax(200px,26%) 1fr;column-gap:6%;row-gap:14px;align-items:start;grid-template-areas:". identity" "portrait biography";margin:clamp(32px,4vw,60px) 0}
+.yl-team .yt-identity{grid-area:identity}
+.yl-team .yt-biography{grid-area:biography}
+.yl-team .yt-biography > .yt-bio:first-child{margin-top:0}
+.yl-team .yt-photo{grid-area:portrait;display:block;width:100%;height:auto;max-width:305px;margin:0;padding:0;border:0;box-shadow:none}
 .yl-team .yt-role{color:#00539f;font:bold 15px/1.5 Arial,sans-serif;letter-spacing:.025em}
 .yl-team .yt-pi h2{font-size:clamp(34px,3.4vw,50px);margin:6px 0}
 .yl-team .yt-title{color:#305778;font-size:18px}
@@ -46,6 +49,7 @@ permalink: /team/
 }
 @media(max-width:700px){
 .yl-team .yt-pi,.yl-team .yt-students{grid-template-columns:1fr;gap:22px}
+.yl-team .yt-pi{grid-template-areas:"portrait" "identity" "biography"}
 .yl-team .yt-photo{width: min(64%,220px)}
 .yl-team .yt-links{gap:12px 24px}
 .yl-team .yt-row{font-size:15px}
@@ -80,10 +84,12 @@ permalink: /team/
   <div class="yt-inner">
     <section class="yt-pi" aria-labelledby="yt-alex">
       <img class="yt-photo" src="/Images/Yitbarek.png" width="390" height="386" alt="Dr. Alex Yitbarek">
-      <div>
+      <div class="yt-identity">
         <p class="yt-role">Principal investigator</p>
         <h2 id="yt-alex">Dr. Alex Yitbarek</h2>
         <p class="yt-title">Assistant Professor, Avian Health Biology · University of Delaware</p>
+      </div>
+      <div class="yt-biography">
         <p class="yt-bio">I study how chickens respond to infection and vaccination. My lab focuses on the immune defenses that protect the gut and respiratory tract. We’re interested in how those defenses develop, how gut microbes and nutrition influence them, and how vaccination before and after hatch can help protect chickens from disease.</p>
         <p class="yt-bio">I’m an assistant professor today because mentors gave me a chance to do research and took the time to teach me. That opportunity changed my life. It’s why working with students is the part of my job I care about most. I want students in my lab to feel comfortable asking questions, to have the guidance they need to try out an idea, and to grow confident enough to take a project in a direction I hadn’t imagined.</p>
         <div class="yt-links">
