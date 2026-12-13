@@ -49,6 +49,7 @@ permalink: /open-positions/
 <div class="yp">
 <div class="yp-head">
 <h1>Open Positions</h1>
+<p class="yp-intro" style="margin-bottom:14px"><strong>We are not currently recruiting MSc or PhD students.</strong> We’ll post new graduate opportunities here as they become available.</p>
 <p class="yp-intro">We study how chickens respond to infection and vaccination. Our work explores how pathogens interact with the immune system and how gut microbes and nutrition influence those responses.</p>
 <div class="yp-links"><a href="https://ayitbarek.github.io/research/">Explore our research</a><a href="https://ayitbarek.github.io/team/">Meet the team</a></div>
 </div>
@@ -56,18 +57,17 @@ permalink: /open-positions/
 <div class="yp-row">
 <div>
 <h2>Graduate research assistantships</h2>
-<p>We welcome MSc and PhD applicants interested in avian health biology. Graduate students work with faculty and collaborators to design experiments, analyze data and write research papers.</p>
-<p>You should have a strong background in immunology, microbiology, molecular biology or poultry nutrition. Strong analytical skills and enthusiasm for research are essential. We especially value previous research experience and peer-reviewed publications.</p>
+<p>Graduate students work with faculty and collaborators to design experiments, analyze data and write research papers.</p>
+<p>For future openings, applicants should have a strong background in immunology, microbiology, molecular biology or poultry nutrition. Strong analytical skills and enthusiasm for research are essential. We especially value previous research experience and peer-reviewed publications.</p>
 </div>
 <div>
-<h3>What to email Dr. Alex Yitbarek</h3>
+<h3>Materials for future graduate openings</h3>
 <ul>
 <li>A cover letter</li>
 <li>Your current CV</li>
 <li>A brief statement describing your research interests and how they connect to our current projects</li>
 <li>Contact information for three academic or professional references</li>
 </ul>
-<a href="mailto:yitbarek@udel.edu?subject=Graduate%20research%20assistantship">Email your graduate application</a>
 </div>
 </div>
 <div class="yp-row">
