@@ -18,13 +18,14 @@ permalink: /team/
 .yl-team h1{font-size:clamp(46px,5.5vw,80px);letter-spacing:-.035em;margin-top:10px}
 .yl-team h1:after{display:block;content:"";width:72px;height:4px;background:#ffd200;margin-top:17px}
 .yl-team .yt-inner{margin:0 7%}
-.yl-team .yt-pi{display:grid;grid-template-columns:minmax(200px,26%) 1fr;column-gap:6%;row-gap:14px;align-items:start;grid-template-areas:". identity" "portrait biography";margin:clamp(32px,4vw,60px) 0}
+.yl-team .yt-pi{display:grid;grid-template-columns:minmax(200px,26%) 1fr;column-gap:6%;row-gap:0;align-items:start;grid-template-areas:". role" "portrait identity" "portrait biography";margin:clamp(32px,4vw,60px) 0}
+.yl-team .yt-pi-role{grid-area:role;margin-bottom:6px}
 .yl-team .yt-identity{grid-area:identity}
 .yl-team .yt-biography{grid-area:biography}
-.yl-team .yt-biography > .yt-bio:first-child{margin-top:0}
+.yl-team .yt-biography > .yt-bio:first-child{margin-top:14px}
 .yl-team .yt-photo{grid-area:portrait;display:block;width:100%;height:auto;max-width:305px;margin:0;padding:0;border:0;box-shadow:none}
 .yl-team .yt-role{color:#00539f;font:bold 15px/1.5 Arial,sans-serif;letter-spacing:.025em}
-.yl-team .yt-pi h2{font-size:clamp(34px,3.4vw,50px);margin:6px 0}
+.yl-team .yt-pi h2{font-size:clamp(34px,3.4vw,50px);margin:0 0 6px}
 .yl-team .yt-title{color:#305778;font-size:18px}
 .yl-team .yt-bio{margin:14px 0 18px;max-width:68ch}
 .yl-team .yt-links{display:flex;gap:14px 36px;flex-wrap:wrap;font-weight:600;font-size:16px}
@@ -49,8 +50,8 @@ permalink: /team/
 }
 @media(max-width:700px){
 .yl-team .yt-pi,.yl-team .yt-students{grid-template-columns:1fr;gap:22px}
-.yl-team .yt-pi{grid-template-areas:"portrait" "identity" "biography"}
-.yl-team .yt-photo{width: min(64%,220px)}
+.yl-team .yt-pi{grid-template-areas:"portrait" "role" "identity" "biography";row-gap:0}
+.yl-team .yt-photo{width:min(64%,220px);margin-bottom:22px}
 .yl-team .yt-links{gap:12px 24px}
 .yl-team .yt-row{font-size:15px}
 .yl-team .yt-row strong{font-size:19px}
@@ -84,8 +85,8 @@ permalink: /team/
   <div class="yt-inner">
     <section class="yt-pi" aria-labelledby="yt-alex">
       <img class="yt-photo" src="/Images/Yitbarek.png" width="390" height="386" alt="Dr. Alex Yitbarek">
+      <p class="yt-role yt-pi-role">Principal investigator</p>
       <div class="yt-identity">
-        <p class="yt-role">Principal investigator</p>
         <h2 id="yt-alex">Dr. Alex Yitbarek</h2>
         <p class="yt-title">Assistant Professor, Avian Health Biology · University of Delaware</p>
       </div>
