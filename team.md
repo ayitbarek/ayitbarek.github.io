@@ -25,7 +25,7 @@ permalink: /team/
 .yl-team .yt-biography > .yt-bio:first-child{margin-top:14px}
 .yl-team .yt-photo{grid-area:portrait;display:block;width:100%;height:auto;max-width:305px;margin:0;padding:0;border:0;box-shadow:none}
 .yl-team .yt-role{color:#00539f;font:bold 15px/1.5 Arial,sans-serif;letter-spacing:.025em}
-.yl-team .yt-pi h2{font-size:clamp(34px,3.4vw,50px);margin:0 0 6px}
+.yl-team .yt-pi h2,.yl-team .yt-students .yt-identity h3{font-size:clamp(34px,3.4vw,50px);margin:0 0 6px}
 .yl-team .yt-title{color:#305778;font-size:18px}
 .yl-team .yt-bio{margin:14px 0 18px;max-width:68ch}
 .yl-team .yt-links{display:flex;gap:14px 36px;flex-wrap:wrap;font-weight:600;font-size:16px}
@@ -33,23 +33,23 @@ permalink: /team/
 .yl-team .yt-links img{width:18px;height:18px;flex:none;margin:0;border:0}
 .yl-team .yt-block{border-top:1px solid #bcd4e6;padding:32px 0 42px}
 .yl-team .yt-block h2{font-size:clamp(29px,2.7vw,38px);margin-bottom:24px}
-.yl-team .yt-students{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:clamp(16px,2vw,28px)}
-.yl-team .yt-students article{background:#f1f7fc;border-top:3px solid #78acd4;padding:clamp(20px,2vw,32px)}
+.yl-team .yt-students article{margin:0;padding:clamp(22px,3vw,38px) 0}
+.yl-team .yt-students article + article{border-top:1px solid #d7e6f0}
+.yl-team .yt-placeholder{aspect-ratio:1;background:radial-gradient(circle at 50% 38%,#aabfce 0 15%,transparent 15.5%),radial-gradient(ellipse 33% 35% at 50% 94%,#aabfce 0 99%,transparent 100%),#edf3f7}
 .yl-team h3{font-size:clamp(25px,2vw,31px);margin:0 0 6px}
-.yl-team .yt-students .yt-role{margin-bottom:13px}
+
 .yl-team .yt-row{display:grid;grid-template-columns:1.2fr 1.4fr 1.25fr .7fr;gap:16px;align-items:baseline;border-bottom:1px solid #d7e6f0;padding:16px 0;font-size:16px}
 .yl-team .yt-row strong{color:#103b60;font:normal 21px/1.3 Georgia,serif}
 .yl-team .yt-row span:last-child{text-align:right;color:#375b75;font-variant-numeric:tabular-nums;white-space:nowrap}
 .yl-team .yt-foot{background:#eaf4fc;padding:22px 7%;border-left:4px solid #ffd200}
 @media(max-width:960px){
-.yl-team .yt-students{grid-template-columns:1fr;gap:18px}
 .yl-team .yt-inner{margin:0 4%}
 .yl-team .yt-row{grid-template-columns:1fr auto;gap:4px 10px}
 .yl-team .yt-row span:last-child{grid-row:1;grid-column:2}
 .yl-team .yt-row span:nth-child(2),.yl-team .yt-row span:nth-child(3){grid-column:1/-1}
 }
 @media(max-width:700px){
-.yl-team .yt-pi,.yl-team .yt-students{grid-template-columns:1fr;gap:22px}
+.yl-team .yt-pi{grid-template-columns:1fr;gap:22px}
 .yl-team .yt-pi{grid-template-areas:"portrait" "role" "identity" "biography";row-gap:0}
 .yl-team .yt-photo{width:min(64%,220px);margin-bottom:22px}
 .yl-team .yt-links{gap:12px 24px}
@@ -114,20 +114,29 @@ permalink: /team/
     <section class="yt-block" aria-labelledby="yt-current">
       <h2 id="yt-current">Current students</h2>
       <div class="yt-students">
-        <article>
-          <h3>Sadique Abdallah</h3>
-          <p class="yt-role">PhD student · 2025–present</p>
-          <p>Infectious bronchitis virus (IBV) can make chickens more susceptible to colibacillosis, a disease caused by avian pathogenic Escherichia coli (APEC). Sadique studies why some chickens develop milder disease than others following exposure to IBV and APEC. The goal is to identify correlates of protection, measurable immune responses associated with a lower risk of disease or less severe illness. These markers could help us assess how well vaccines protect chickens against colibacillosis.</p>
+        <article class="yt-pi">
+          <div class="yt-photo yt-placeholder" aria-hidden="true"></div>
+          <p class="yt-role yt-pi-role">PhD student · 2025–present</p>
+          <div class="yt-identity">
+            <h3>Sadique Abdallah</h3>
+            <p class="yt-bio">Infectious bronchitis virus (IBV) can make chickens more susceptible to colibacillosis, a disease caused by avian pathogenic Escherichia coli (APEC). Sadique studies why some chickens develop milder disease than others following exposure to IBV and APEC. The goal is to identify correlates of protection, measurable immune responses associated with a lower risk of disease or less severe illness. These markers could help us assess how well vaccines protect chickens against colibacillosis.</p>
+          </div>
         </article>
-        <article>
-          <h3>Da’Ja Moultrie</h3>
-          <p class="yt-role">MSc student · 2026–present</p>
-          <p>Da’Ja studies whether providing nutrients to the developing chick before hatch (<i>in ovo</i>) improves its ability to resist necrotic enteritis after hatch. The longer-term goal is to determine whether adjusting breeder hen diets can improve nutrient deposition in eggs and strengthen disease resistance in their offspring.</p>
+        <article class="yt-pi">
+          <div class="yt-photo yt-placeholder" aria-hidden="true"></div>
+          <p class="yt-role yt-pi-role">MSc student · 2026–present</p>
+          <div class="yt-identity">
+            <h3>Da’Ja Moultrie</h3>
+            <p class="yt-bio">Da’Ja studies whether providing nutrients to the developing chick before hatch (<i>in ovo</i>) improves its ability to resist necrotic enteritis after hatch. The longer-term goal is to determine whether adjusting breeder hen diets can improve nutrient deposition in eggs and strengthen disease resistance in their offspring.</p>
+          </div>
         </article>
-        <article>
-          <h3>Jackson Carlisle</h3>
-          <p class="yt-role">Undergraduate student · 2026–present</p>
-          <p>Jackson is interested in the role of the gut microbiome in necrotic enteritis in chickens.</p>
+        <article class="yt-pi">
+          <div class="yt-photo yt-placeholder" aria-hidden="true"></div>
+          <p class="yt-role yt-pi-role">Undergraduate student · 2026–present</p>
+          <div class="yt-identity">
+            <h3>Jackson Carlisle</h3>
+            <p class="yt-bio">Jackson is interested in the role of the gut microbiome in necrotic enteritis in chickens.</p>
+          </div>
         </article>
       </div>
     </section>
