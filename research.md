@@ -9,7 +9,7 @@ permalink: /research/
 .yr *{box-sizing:border-box}
 .yr h1,.yr h2,.yr h3,.yr p{padding:0;margin:0;border:none;text-align:left}
 .yr h1,.yr h2,.yr h3{font:normal 32px/1.17 Georgia,serif;color:var(--ink);text-wrap:balance}
-.yr .yr-lead{background:linear-gradient(110deg,#d9edff,#c8e5fc 60%,#badefa);padding:clamp(28px,5vw,72px) 7%;border-top:4px solid var(--blue)}
+.yr .yr-lead{background:linear-gradient(110deg,#d9edff,#c8e5fc 60%,#badefa);padding:clamp(20px,3.2vw,44px) 7%;border-top:4px solid var(--blue)}
 .yr .yr-by{color:var(--blue);font:600 clamp(18px,1.65vw,24px)/1.45 Arial,sans-serif}
 .yr h1{font-size:clamp(48px,5.5vw,80px);letter-spacing:-.035em;margin:10px 0 20px}
 .yr h1:after{display:block;content:"";width:72px;height:4px;background:#ffd200;margin-top:17px}
