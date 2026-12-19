@@ -67,7 +67,8 @@ permalink: /publications/
       <h2 class="yp-section" id="journals-title">Journal articles</h2>
       <div class="yp-filters" hidden>
         <label>Search<input type="search" placeholder="Title, author, topic or venue"></label>
-        <label>Year<select><option value="">All years</option></select></label>
+        <label>Topic<select class="yp-topic"><option value="">All topics</option></select></label>
+        <label>Year<select class="yp-year-filter"><option value="">All years</option></select></label>
         <button type="button">Clear filters</button>
       </div>
       <p class="yp-count" role="status" aria-live="polite"></p>
@@ -101,7 +102,8 @@ permalink: /publications/
       <h2 class="yp-section" id="abstracts-title">Conference Abstracts &amp; Proceedings</h2>
       <div class="yp-filters" hidden>
         <label>Search<input type="search" placeholder="Title, author, topic or venue"></label>
-        <label>Year<select><option value="">All years</option></select></label>
+        <label>Topic<select class="yp-topic"><option value="">All topics</option></select></label>
+        <label>Year<select class="yp-year-filter"><option value="">All years</option></select></label>
         <button type="button">Clear filters</button>
       </div>
       <p class="yp-count" role="status" aria-live="polite"></p>
@@ -138,24 +140,41 @@ permalink: /publications/
  const bar=root.querySelector('.yp-switch');
  const keys=Array.from(bar.querySelectorAll('button'));
  const clean=s=>s.normalize('NFD').toLowerCase().replace(/[\u0300-\u036f]/g,'').replace(/[–—-]/g,' ');
+ const topicRules = [
+   ['Avian influenza', /\b(?:avian influenza|h[579]n\d+|hpai[v]?|lpai[v]?)\b/],
+   ['Vaccines & vaccination', /\b(?:vaccin\w*|immuniz\w*|immunis\w*|adjuvants?)\b/],
+   ['Innate immunity', /\b(?:innate|toll like|tlrs?\d*|interferons?|antimicrobial peptides?|cpg odn)\b/],
+   ['Gut microbiome', /\b(?:microbiom\w*|microbiota|microflora|microbial (?:succession|resilience)|gut microbial)\b/],
+   ['Nutrition', /\b(?:nutri\w*|diet\w*|feed|fed|vitamins?|folic acid|selenium|prebiotics?|probiotics?|synbiotics?|phytase|trace minerals?)\b/],
+   ['Necrotic enteritis', /\bnecrotic enteritis\b/]
+ ];
  const lists=keys.map(button=>{
    const panel=root.querySelector('#'+button.getAttribute('aria-controls'));
-   const records=Array.from(panel.querySelectorAll('article'),el=>({el,year:el.dataset.year,text:clean(el.textContent)}));
-   const field=panel.querySelector('input'),year=panel.querySelector('select'),count=panel.querySelector('.yp-count');
+   const records=Array.from(panel.querySelectorAll('article'),el=>{
+     const title = clean(el.querySelector('h3').textContent);
+     const topics = topicRules.filter(([, pattern]) => pattern.test(title)).map(([label]) => label);
+     return {el, year:el.dataset.year, text:clean(el.textContent), topics};
+   });
+   const field=panel.querySelector('input'),year=panel.querySelector('.yp-year-filter'),count=panel.querySelector('.yp-count');
+   const topic = panel.querySelector('.yp-topic');
+   for (const [label] of topicRules) {
+     if (records.some(record => record.topics.includes(label))) topic.add(new Option(label, label));
+   }
    button.textContent+=' ('+records.length+')';
    [...new Set(records.map(r=>r.year).filter(Boolean))].sort().reverse().forEach(y=>year.add(new Option(y,y)));
    function update(){
      const words=clean(field.value).trim().split(/\s+/);
      let total=0;
      records.forEach(r=>{
-       r.el.hidden=!!((year.value && year.value!==r.year)||!words.every(w=>r.text.includes(w)));
+       r.el.hidden=!!((year.value && year.value!==r.year)||(topic.value && !r.topics.includes(topic.value))||!words.every(w=>r.text.includes(w)));
        if(!r.el.hidden)total++;
      });
      count.textContent=total?total+' of '+records.length+' records':'No matches. Try another term or clear the filters.';
    }
    field.addEventListener('input',update);
+   topic.addEventListener('change',update);
    year.addEventListener('change',update);
-   panel.querySelector('.yp-filters button').addEventListener('click',()=>{field.value='';year.value='';update();field.focus()});
+   panel.querySelector('.yp-filters button').addEventListener('click',()=>{field.value='';year.value='';topic.value='';update();field.focus()});
    panel.querySelector('.yp-filters').hidden=false;
    update();
    return panel;
