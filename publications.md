@@ -68,7 +68,6 @@ permalink: /publications/
       <div class="yp-filters" hidden>
         <label>Search<input type="search" placeholder="Title, author, topic or venue"></label>
         <label>Topic<select class="yp-topic"><option value="">All topics</option></select></label>
-        <label>Year<select class="yp-year-filter"><option value="">All years</option></select></label>
         <button type="button">Clear filters</button>
       </div>
       <p class="yp-count" role="status" aria-live="polite"></p>
@@ -103,7 +102,6 @@ permalink: /publications/
       <div class="yp-filters" hidden>
         <label>Search<input type="search" placeholder="Title, author, topic or venue"></label>
         <label>Topic<select class="yp-topic"><option value="">All topics</option></select></label>
-        <label>Year<select class="yp-year-filter"><option value="">All years</option></select></label>
         <button type="button">Clear filters</button>
       </div>
       <p class="yp-count" role="status" aria-live="polite"></p>
@@ -146,35 +144,35 @@ permalink: /publications/
    ['Innate immunity', /\b(?:innate|toll like|tlrs?\d*|interferons?|antimicrobial peptides?|cpg odn)\b/],
    ['Gut microbiome', /\b(?:microbiom\w*|microbiota|microflora|microbial (?:succession|resilience)|gut microbial)\b/],
    ['Nutrition', /\b(?:nutri\w*|diet\w*|feed|fed|vitamins?|folic acid|selenium|prebiotics?|probiotics?|synbiotics?|phytase|trace minerals?)\b/],
-   ['Necrotic enteritis', /\bnecrotic enteritis\b/]
+   ['Necrotic enteritis', /\b(?:necrotic\s+enteritis|clostridium\s+perfringens|c\.?\s*perfringens)\b/],
+   ['Campylobacter', /\b(?:campylobacter\w*|c\.?\s+jejuni|c\.\s*coli)\b/],
+   ['In ovo', /\bin\s+ovo\b/]
  ];
  const lists=keys.map(button=>{
    const panel=root.querySelector('#'+button.getAttribute('aria-controls'));
    const records=Array.from(panel.querySelectorAll('article'),el=>{
      const title = clean(el.querySelector('h3').textContent);
      const topics = topicRules.filter(([, pattern]) => pattern.test(title)).map(([label]) => label);
-     return {el, year:el.dataset.year, text:clean(el.textContent), topics};
+     return {el,  text:clean(el.textContent), topics};
    });
-   const field=panel.querySelector('input'),year=panel.querySelector('.yp-year-filter'),count=panel.querySelector('.yp-count');
+   const field=panel.querySelector('input'),count=panel.querySelector('.yp-count');
    const topic = panel.querySelector('.yp-topic');
    for (const [label] of topicRules) {
      if (records.some(record => record.topics.includes(label))) topic.add(new Option(label, label));
    }
    button.textContent+=' ('+records.length+')';
-   [...new Set(records.map(r=>r.year).filter(Boolean))].sort().reverse().forEach(y=>year.add(new Option(y,y)));
    function update(){
      const words=clean(field.value).trim().split(/\s+/);
      let total=0;
      records.forEach(r=>{
-       r.el.hidden=!!((year.value && year.value!==r.year)||(topic.value && !r.topics.includes(topic.value))||!words.every(w=>r.text.includes(w)));
+       r.el.hidden=!!((topic.value && !r.topics.includes(topic.value))||!words.every(w=>r.text.includes(w)));
        if(!r.el.hidden)total++;
      });
      count.textContent=total?total+' of '+records.length+' records':'No matches. Try another term or clear the filters.';
    }
    field.addEventListener('input',update);
    topic.addEventListener('change',update);
-   year.addEventListener('change',update);
-   panel.querySelector('.yp-filters button').addEventListener('click',()=>{field.value='';year.value='';topic.value='';update();field.focus()});
+   panel.querySelector('.yp-filters button').addEventListener('click',()=>{field.value='';topic.value='';update();field.focus()});
    panel.querySelector('.yp-filters').hidden=false;
    update();
    return panel;
