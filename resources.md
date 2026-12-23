@@ -58,6 +58,30 @@ form.addEventListener('submit', async event => {
     const plain = await crypto.subtle.decrypt({name:'AES-GCM', iv:bytes(packet.iv)}, key, bytes(packet.data));
     const fragment = document.createElement('template');
     fragment.innerHTML = new TextDecoder().decode(plain);
+/* guide-new-tab-v1 */
+(function setupGuide(root){
+ for(const section of root.querySelectorAll('section[data-lr-guide="01"]')){
+  const file=section.querySelector('a[download="Microbiome.html"]');
+  const old=section.querySelector('details');
+  if(!old||!file)continue;
+  const source=file.getAttribute('href')||'';
+  try{
+   if(!source.startsWith('data:text/html;base64,'))throw Error();
+   const bytes=Uint8Array.from(atob(source.slice(source.indexOf(',')+1)),c=>c.charCodeAt(0));
+   const body=new TextDecoder('utf-8',{fatal:true}).decode(bytes);
+   if(!body.includes('<title>From FASTQ to phyloseq</title>'))throw Error();
+   const url=URL.createObjectURL(new Blob([bytes],{type:'text/html;charset=utf-8'}));
+   const link=document.createElement('a');
+   link.href=url;link.target='_blank';link.rel='noopener noreferrer';
+   link.textContent='Open interactive guide in a new tab';
+   link.style.cssText='display:inline-block;background:#00539f;color:white;padding:12px 18px;border-radius:5px;text-decoration:none;font-weight:600';
+   old.replaceWith(link);
+  }catch{
+   old.replaceWith(document.createTextNode('Use the offline download below and open it in your browser.'));
+  }
+ }
+})(fragment.content);
+
 /* lab-resource-pages-v2 */
 {function mount(root,model,preview=false){
  const create=(tag,text)=>{const n=document.createElement(tag);if(text!==undefined)n.textContent=text;return n};
